@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Month,Month_Num,Quarter,Customer_ID,Customer_Name,Customer_Segment,Region,City,Category,Product_Name,Quantity,Unit_Price_INR,Discount_Pct,Sales_INR,Profit_INR
+ORD-2026-2001,2026-11-01,Nov,11,Q4,CUST-1099,Ananya Deshmukh,Consumer,East,Kolkata,Apparel,Formal Shirt,1,1297.04,0,1297.04,466.93
+ORD-2026-2002,2026-08-30,Aug,8,Q3,CUST-1041,Siddharth Bansal,Corporate,West,Pune,Electronics,Smart Watch,2,4807.89,15,8173.41,1512.08
+ORD-2026-2003,2026-03-11,Mar,3,Q1,CUST-1116,Divya Gupta,Consumer,West,Ahmedabad,Apparel,Running Sneakers,2,3035.61,5,5767.66,1759.14
+ORD-2026-2004,2026-12-03,Dec,12,Q4,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Apparel,Cotton Kurta Set,5,1608.35,5,7639.66,2712.08
+ORD-2026-2005,2026-07-14,Jul,7,Q3,CUST-1026,Aditya Iyer,Consumer,North,Delhi,Home & Kitchen,Air Fryer 4L,1,5334.32,0,5334.32,1440.27
+ORD-2026-2006,2026-11-24,Nov,11,Q4,CUST-1093,Neha Menon,Corporate,West,Pune,Office Supplies,Ergonomic Chair,5,8113.3,15,34481.53,6034.27
+ORD-2026-2007,2026-10-04,Oct,10,Q4,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Home & Kitchen,Air Fryer 4L,1,5229.68,5,4968.2,1217.21
+ORD-2026-2008,2026-07-14,Jul,7,Q3,CUST-1016,Nikhil Joshi,Small Business,West,Ahmedabad,Home & Kitchen,Air Fryer 4L,1,5317.93,10,4786.14,1052.95
+ORD-2026-2009,2026-11-30,Nov,11,Q4,CUST-1017,Divya Menon,Corporate,North,Delhi,Home & Kitchen,Electric Kettle,3,1571.49,10,4243.02,1060.76
+ORD-2026-2010,2026-07-28,Jul,7,Q3,CUST-1077,Aarav Mehta,Consumer,South,Hyderabad,Office Supplies,Laser Printer,1,12491.95,10,11242.76,1573.99
+ORD-2026-2011,2026-08-02,Aug,8,Q3,CUST-1004,Nikhil Rao,Consumer,East,Bhubaneswar,Electronics,Wireless Earbuds,2,2501.53,10,4502.75,1125.69
+ORD-2026-2012,2026-06-04,Jun,6,Q2,CUST-1075,Neha Verma,Consumer,West,Ahmedabad,Electronics,Portable SSD 1TB,1,7524.01,5,7147.81,1393.82
+ORD-2026-2013,2026-09-18,Sep,9,Q3,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Office Supplies,Desk Organizer Set,1,1240.6,10,1116.54,334.96
+ORD-2026-2014,2026-08-13,Aug,8,Q3,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Apparel,Formal Shirt,2,1345.41,5,2556.28,856.35
+ORD-2026-2015,2026-08-18,Aug,8,Q3,CUST-1031,Riya Malhotra,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,2,2584.34,5,4910.25,1350.32
+ORD-2026-2016,2026-10-04,Oct,10,Q4,CUST-1085,Pooja Joshi,Consumer,West,Pune,Office Supplies,Standing Desk,1,18444.75,5,17522.51,3241.66
+ORD-2026-2017,2026-11-12,Nov,11,Q4,CUST-1100,Pooja Kulkarni,Consumer,West,Mumbai,Electronics,Portable SSD 1TB,1,7785.29,10,7006.76,1191.15
+ORD-2026-2018,2026-10-26,Oct,10,Q4,CUST-1024,Aditya Sharma,Consumer,South,Chennai,Office Supplies,Ergonomic Chair,1,8777.0,15,7460.45,1305.58
+ORD-2026-2019,2026-12-10,Dec,12,Q4,CUST-1085,Pooja Joshi,Consumer,West,Pune,Apparel,Formal Shirt,1,1253.15,10,1127.84,349.63
+ORD-2026-2020,2026-08-28,Aug,8,Q3,CUST-1114,Vikram Pillai,Small Business,South,Chennai,Office Supplies,Laser Printer,1,11640.75,10,10476.68,1466.74
+ORD-2026-2021,2026-03-25,Mar,3,Q1,CUST-1101,Priya Menon,Corporate,North,Delhi,Electronics,Portable SSD 1TB,2,7433.2,10,13379.76,2274.56
+ORD-2026-2022,2026-05-23,May,5,Q2,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Office Supplies,Ergonomic Chair,3,8317.5,10,22457.25,4491.45
+ORD-2026-2023,2026-03-10,Mar,3,Q1,CUST-1003,Kavya Rao,Corporate,South,Chennai,Apparel,Cotton Kurta Set,3,1669.7,15,4257.74,1298.61
+ORD-2026-2024,2026-02-22,Feb,2,Q1,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Apparel,Formal Shirt,3,1261.62,0,3784.86,1362.55
+ORD-2026-2025,2026-11-12,Nov,11,Q4,CUST-1054,Siddharth Chauhan,Small Business,South,Bengaluru,Apparel,Cotton Kurta Set,4,1542.17,5,5860.25,2080.39
+ORD-2026-2026,2026-04-15,Apr,4,Q2,CUST-1041,Siddharth Bansal,Corporate,West,Pune,Home & Kitchen,Ceramic Dinner Set,3,2381.59,5,6787.53,2002.32
+ORD-2026-2027,2026-01-06,Jan,1,Q1,CUST-1081,Pooja Rao,Consumer,South,Hyderabad,Electronics,Smart Watch,3,4873.35,10,13158.05,2763.19
+ORD-2026-2028,2026-03-14,Mar,3,Q1,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Home & Kitchen,Ceramic Dinner Set,1,2466.4,5,2343.08,691.21
+ORD-2026-2029,2026-09-10,Sep,9,Q3,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Electronics,27-inch 4K Monitor,1,16012.11,10,14410.9,2738.07
+ORD-2026-2030,2026-04-21,Apr,4,Q2,CUST-1084,Arjun Bansal,Consumer,East,Kolkata,Electronics,Smart Watch,1,4946.7,0,4946.7,1286.14
+ORD-2026-2031,2026-10-08,Oct,10,Q4,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Home & Kitchen,Electric Kettle,3,1435.27,0,4305.81,1291.74
+ORD-2026-2032,2026-11-10,Nov,11,Q4,CUST-1044,Sneha Nair,Corporate,South,Hyderabad,Apparel,Cotton Kurta Set,3,1629.27,0,4887.81,1857.37
+ORD-2026-2033,2026-10-29,Oct,10,Q4,CUST-1008,Ananya Bansal,Small Business,South,Hyderabad,Electronics,27-inch 4K Monitor,1,15608.64,5,14828.21,3188.07
+ORD-2026-2034,2026-09-17,Sep,9,Q3,CUST-1081,Pooja Rao,Consumer,South,Hyderabad,Apparel,Denim Jacket,1,2348.77,5,2231.33,725.18
+ORD-2026-2035,2026-01-02,Jan,1,Q1,CUST-1061,Pooja Malhotra,Small Business,North,Chandigarh,Apparel,Running Sneakers,1,3029.63,0,3029.63,999.78
+ORD-2026-2036,2026-12-23,Dec,12,Q4,CUST-1029,Ananya Bansal,Consumer,South,Bengaluru,Electronics,Smart Watch,2,4821.87,5,9161.55,2152.96
+ORD-2026-2037,2026-07-07,Jul,7,Q3,CUST-1111,Divya Sen,Consumer,South,Chennai,Home & Kitchen,Ceramic Dinner Set,2,2492.09,5,4734.97,1396.82
+ORD-2026-2038,2026-05-13,May,5,Q2,CUST-1119,Meera Sen,Corporate,West,Mumbai,Electronics,Wireless Earbuds,2,2562.73,10,4612.91,1153.23
+ORD-2026-2039,2026-09-11,Sep,9,Q3,CUST-1091,Siddharth Agarwal,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,4,3882.04,5,14751.75,3761.7
+ORD-2026-2040,2026-03-30,Mar,3,Q1,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Apparel,Denim Jacket,2,2454.53,0,4909.06,1718.17
+ORD-2026-2041,2026-11-14,Nov,11,Q4,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Apparel,Cotton Kurta Set,1,1601.75,0,1601.75,608.66
+ORD-2026-2042,2026-07-18,Jul,7,Q3,CUST-1044,Sneha Nair,Corporate,South,Hyderabad,Home & Kitchen,Ceramic Dinner Set,3,2375.12,5,6769.09,1996.88
+ORD-2026-2043,2026-10-25,Oct,10,Q4,CUST-1048,Rohan Sharma,Corporate,North,Delhi,Apparel,Cotton Kurta Set,4,1571.03,10,5655.71,1866.38
+ORD-2026-2044,2026-11-06,Nov,11,Q4,CUST-1059,Pooja Kulkarni,Corporate,West,Mumbai,Electronics,Wireless Earbuds,2,2583.93,5,4909.47,1350.1
+ORD-2026-2045,2026-03-31,Mar,3,Q1,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Electronics,Wireless Earbuds,1,2613.16,5,2482.5,682.69
+ORD-2026-2046,2026-11-15,Nov,11,Q4,CUST-1115,Pooja Iyer,Small Business,South,Hyderabad,Electronics,Smart Watch,2,5047.54,10,9085.57,1907.97
+ORD-2026-2047,2026-10-31,Oct,10,Q4,CUST-1040,Riya Verma,Consumer,West,Pune,Apparel,Denim Jacket,1,2418.88,0,2418.88,846.61
+ORD-2026-2048,2026-03-26,Mar,3,Q1,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Apparel,Formal Shirt,2,1268.67,5,2410.47,807.51
+ORD-2026-2049,2026-01-24,Jan,1,Q1,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Office Supplies,Desk Organizer Set,1,1247.52,10,1122.77,336.83
+ORD-2026-2050,2026-07-09,Jul,7,Q3,CUST-1115,Pooja Iyer,Small Business,South,Hyderabad,Office Supplies,Ergonomic Chair,1,8922.91,5,8476.76,1907.27
+ORD-2026-2051,2026-12-17,Dec,12,Q4,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Home & Kitchen,LED Desk Lamp,1,1405.53,10,1264.98,366.84
+ORD-2026-2052,2026-12-12,Dec,12,Q4,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Apparel,Running Sneakers,3,3024.99,10,8167.47,2286.89
+ORD-2026-2053,2026-12-10,Dec,12,Q4,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Electronics,Portable SSD 1TB,4,7825.72,15,26607.45,3858.08
+ORD-2026-2054,2026-03-31,Mar,3,Q1,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Apparel,Cotton Kurta Set,1,1639.54,5,1557.56,552.93
+ORD-2026-2055,2026-02-02,Feb,2,Q1,CUST-1048,Rohan Sharma,Corporate,North,Delhi,Home & Kitchen,Electric Kettle,4,1510.74,10,5438.66,1359.66
+ORD-2026-2056,2026-02-21,Feb,2,Q1,CUST-1018,Pooja Nair,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer 4L,1,5521.8,5,5245.71,1285.2
+ORD-2026-2057,2026-08-13,Aug,8,Q3,CUST-1116,Divya Gupta,Consumer,West,Ahmedabad,Apparel,Running Sneakers,1,2879.67,10,2591.7,725.68
+ORD-2026-2058,2026-09-26,Sep,9,Q3,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Apparel,Denim Jacket,1,2422.33,5,2301.21,747.89
+ORD-2026-2059,2026-08-07,Aug,8,Q3,CUST-1109,Aarav Joshi,Small Business,West,Mumbai,Office Supplies,Laser Printer,3,11681.01,5,33290.88,5493.0
+ORD-2026-2060,2026-08-28,Aug,8,Q3,CUST-1074,Priya Reddy,Consumer,West,Pune,Apparel,Running Sneakers,2,3051.38,15,5187.35,1322.77
+ORD-2026-2061,2026-10-13,Oct,10,Q4,CUST-1051,Ananya Pillai,Consumer,North,Delhi,Home & Kitchen,LED Desk Lamp,1,1411.23,0,1411.23,479.82
+ORD-2026-2062,2026-08-30,Aug,8,Q3,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Electronics,Smart Watch,3,4833.18,10,13049.59,2740.41
+ORD-2026-2063,2026-01-27,Jan,1,Q1,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Home & Kitchen,Ceramic Dinner Set,1,2475.92,0,2475.92,792.29
+ORD-2026-2064,2026-11-05,Nov,11,Q4,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Electronics,27-inch 4K Monitor,3,15304.34,10,41321.72,7851.13
+ORD-2026-2065,2026-12-03,Dec,12,Q4,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Electronics,Portable SSD 1TB,2,7233.04,5,13742.78,2679.84
+ORD-2026-2066,2026-12-06,Dec,12,Q4,CUST-1094,Nikhil Rao,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,2,2506.89,5,4763.09,1309.85
+ORD-2026-2067,2026-06-02,Jun,6,Q2,CUST-1043,Rahul Kulkarni,Corporate,West,Pune,Office Supplies,Laser Printer,2,12486.8,10,22476.24,3146.67
+ORD-2026-2068,2026-09-25,Sep,9,Q3,CUST-1040,Riya Verma,Consumer,West,Pune,Apparel,Running Sneakers,2,2877.02,10,5178.64,1450.02
+ORD-2026-2069,2026-11-18,Nov,11,Q4,CUST-1095,Ananya Pillai,Consumer,North,Delhi,Office Supplies,Standing Desk,1,18532.36,0,18532.36,3891.8
+ORD-2026-2070,2026-10-19,Oct,10,Q4,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Apparel,Cotton Kurta Set,1,1651.56,10,1486.4,490.51
+ORD-2026-2071,2026-10-06,Oct,10,Q4,CUST-1038,Arjun Patel,Corporate,East,Kolkata,Home & Kitchen,Electric Kettle,3,1568.58,5,4470.45,1229.37
+ORD-2026-2072,2026-09-09,Sep,9,Q3,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Apparel,Denim Jacket,3,2424.98,15,6183.7,1700.52
+ORD-2026-2073,2026-10-01,Oct,10,Q4,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Electronics,Portable SSD 1TB,4,7379.8,5,28043.24,5468.43
+ORD-2026-2074,2026-04-22,Apr,4,Q2,CUST-1096,Arjun Rao,Corporate,West,Ahmedabad,Electronics,27-inch 4K Monitor,3,15069.75,15,38427.86,6340.6
+ORD-2026-2075,2026-06-30,Jun,6,Q2,CUST-1109,Aarav Joshi,Small Business,West,Mumbai,Electronics,Smart Watch,4,5160.34,5,19609.29,4608.18
+ORD-2026-2076,2026-07-25,Jul,7,Q3,CUST-1083,Neha Menon,Consumer,South,Hyderabad,Apparel,Formal Shirt,3,1263.64,15,3222.28,918.35
+ORD-2026-2077,2026-12-04,Dec,12,Q4,CUST-1055,Sneha Mehta,Consumer,North,Chandigarh,Office Supplies,Laser Printer,1,12217.1,5,11606.24,1915.03
+ORD-2026-2078,2026-12-22,Dec,12,Q4,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Electronics,Smart Watch,3,4874.79,15,12430.71,2299.68
+ORD-2026-2079,2026-05-27,May,5,Q2,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Apparel,Running Sneakers,3,3082.03,5,8783.79,2679.06
+ORD-2026-2080,2026-01-31,Jan,1,Q1,CUST-1023,Nikhil Patel,Consumer,West,Pune,Office Supplies,Laser Printer,1,11848.75,0,11848.75,2251.26
+ORD-2026-2081,2026-05-25,May,5,Q2,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Home & Kitchen,Ceramic Dinner Set,3,2521.21,10,6807.27,1837.96
+ORD-2026-2082,2026-11-15,Nov,11,Q4,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Office Supplies,Ergonomic Chair,3,8590.08,0,25770.24,6442.56
+ORD-2026-2083,2026-09-13,Sep,9,Q3,CUST-1114,Vikram Pillai,Small Business,South,Chennai,Office Supplies,Ergonomic Chair,3,8711.43,10,23520.86,4704.17
+ORD-2026-2084,2026-08-25,Aug,8,Q3,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Home & Kitchen,Air Fryer 4L,3,5614.11,0,16842.33,4547.43
+ORD-2026-2085,2026-12-21,Dec,12,Q4,CUST-1108,Priya Iyer,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,1,3899.24,10,3509.32,807.14
+ORD-2026-2086,2026-08-15,Aug,8,Q3,CUST-1009,Sneha Sen,Consumer,South,Bengaluru,Office Supplies,Laser Printer,3,11492.37,0,34477.11,6550.65
+ORD-2026-2087,2026-12-12,Dec,12,Q4,CUST-1039,Aditya Patel,Small Business,West,Pune,Office Supplies,Standing Desk,3,18512.81,10,49984.59,7997.53
+ORD-2026-2088,2026-02-01,Feb,2,Q1,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Apparel,Denim Jacket,4,2434.94,15,8278.8,2276.67
+ORD-2026-2089,2026-10-24,Oct,10,Q4,CUST-1077,Aarav Mehta,Consumer,South,Hyderabad,Apparel,Denim Jacket,1,2451.62,5,2329.04,756.94
+ORD-2026-2090,2026-08-25,Aug,8,Q3,CUST-1017,Divya Menon,Corporate,North,Delhi,Home & Kitchen,Air Fryer 4L,2,5567.56,0,11135.12,3006.48
+ORD-2026-2091,2026-07-04,Jul,7,Q3,CUST-1042,Rahul Gupta,Consumer,South,Bengaluru,Home & Kitchen,LED Desk Lamp,1,1467.64,10,1320.88,383.06
+ORD-2026-2092,2026-06-09,Jun,6,Q2,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Home & Kitchen,Air Fryer 4L,3,5272.85,5,15027.62,3681.77
+ORD-2026-2093,2026-11-30,Nov,11,Q4,CUST-1049,Nikhil Rao,Small Business,South,Hyderabad,Office Supplies,Laser Printer,3,12435.0,0,37305.0,7087.95
+ORD-2026-2094,2026-11-04,Nov,11,Q4,CUST-1079,Kabir Kulkarni,Consumer,North,Chandigarh,Electronics,Mechanical Keyboard,1,3828.52,10,3445.67,792.5
+ORD-2026-2095,2026-11-02,Nov,11,Q4,CUST-1083,Neha Menon,Consumer,South,Hyderabad,Home & Kitchen,Air Fryer 4L,3,5715.68,5,16289.69,3990.97
+ORD-2026-2096,2026-09-27,Sep,9,Q3,CUST-1045,Arjun Patel,Small Business,South,Chennai,Apparel,Formal Shirt,1,1300.84,15,1105.71,315.13
+ORD-2026-2097,2026-01-07,Jan,1,Q1,CUST-1117,Karan Joshi,Corporate,East,Bhubaneswar,Apparel,Formal Shirt,3,1330.74,5,3792.61,1270.52
+ORD-2026-2098,2026-05-19,May,5,Q2,CUST-1016,Nikhil Joshi,Small Business,West,Ahmedabad,Home & Kitchen,Ceramic Dinner Set,2,2558.62,10,4605.52,1243.49
+ORD-2026-2099,2026-12-14,Dec,12,Q4,CUST-1107,Arjun Agarwal,Consumer,West,Pune,Home & Kitchen,Electric Kettle,1,1551.36,5,1473.79,405.29
+ORD-2026-2100,2026-11-20,Nov,11,Q4,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Apparel,Formal Shirt,1,1361.34,5,1293.27,433.25
+ORD-2026-2101,2026-02-19,Feb,2,Q1,CUST-1118,Priya Agarwal,Consumer,South,Hyderabad,Office Supplies,Laser Printer,3,11662.75,10,31489.42,4408.52
+ORD-2026-2102,2026-06-15,Jun,6,Q2,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Apparel,Running Sneakers,1,2923.07,10,2630.76,736.61
+ORD-2026-2103,2026-10-15,Oct,10,Q4,CUST-1100,Pooja Kulkarni,Consumer,West,Mumbai,Office Supplies,Ergonomic Chair,1,8231.11,10,7408.0,1481.6
+ORD-2026-2104,2026-11-24,Nov,11,Q4,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Apparel,Formal Shirt,1,1363.0,10,1226.7,380.28
+ORD-2026-2105,2026-12-08,Dec,12,Q4,CUST-1100,Pooja Kulkarni,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,2,3856.03,10,6940.85,1596.4
+ORD-2026-2106,2026-04-09,Apr,4,Q2,CUST-1034,Meera Deshmukh,Consumer,West,Mumbai,Apparel,Denim Jacket,2,2335.78,0,4671.56,1635.05
+ORD-2026-2107,2026-10-10,Oct,10,Q4,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Home & Kitchen,Electric Kettle,4,1476.36,15,5019.62,1129.41
+ORD-2026-2108,2026-05-02,May,5,Q2,CUST-1056,Simran Patel,Consumer,North,Chandigarh,Apparel,Cotton Kurta Set,1,1591.3,0,1591.3,604.69
+ORD-2026-2109,2026-01-27,Jan,1,Q1,CUST-1042,Rahul Gupta,Consumer,South,Bengaluru,Apparel,Formal Shirt,1,1235.0,10,1111.5,344.56
+ORD-2026-2110,2026-09-02,Sep,9,Q3,CUST-1052,Riya Deshmukh,Consumer,South,Bengaluru,Office Supplies,Laser Printer,1,11475.76,10,10328.18,1445.95
+ORD-2026-2111,2026-11-10,Nov,11,Q4,CUST-1023,Nikhil Patel,Consumer,West,Pune,Office Supplies,Standing Desk,1,18599.12,10,16739.21,2678.27
+ORD-2026-2112,2026-12-12,Dec,12,Q4,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer Set,1,1273.26,10,1145.93,343.78
+ORD-2026-2113,2026-11-05,Nov,11,Q4,CUST-1029,Ananya Bansal,Consumer,South,Bengaluru,Office Supplies,Laser Printer,1,11858.12,10,10672.31,1494.12
+ORD-2026-2114,2026-02-21,Feb,2,Q1,CUST-1098,Nikhil Deshmukh,Consumer,North,Jaipur,Home & Kitchen,Electric Kettle,1,1536.03,10,1382.43,345.61
+ORD-2026-2115,2026-03-26,Mar,3,Q1,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Office Supplies,Desk Organizer Set,1,1335.5,10,1201.95,360.58
+ORD-2026-2116,2026-02-03,Feb,2,Q1,CUST-1028,Kabir Patel,Corporate,South,Hyderabad,Home & Kitchen,Ceramic Dinner Set,2,2502.72,10,4504.9,1216.32
+ORD-2026-2117,2026-04-08,Apr,4,Q2,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Office Supplies,Standing Desk,2,18323.5,10,32982.3,5277.17
+ORD-2026-2118,2026-04-14,Apr,4,Q2,CUST-1056,Simran Patel,Consumer,North,Chandigarh,Electronics,Mechanical Keyboard,1,3970.41,10,3573.37,821.88
+ORD-2026-2119,2026-08-16,Aug,8,Q3,CUST-1043,Rahul Kulkarni,Corporate,West,Pune,Home & Kitchen,Air Fryer 4L,5,5433.55,10,24450.98,5379.22
+ORD-2026-2120,2026-11-14,Nov,11,Q4,CUST-1041,Siddharth Bansal,Corporate,West,Pune,Apparel,Cotton Kurta Set,4,1628.92,10,5864.11,1935.16
+ORD-2026-2121,2026-09-18,Sep,9,Q3,CUST-1108,Priya Iyer,Consumer,West,Mumbai,Office Supplies,Desk Organizer Set,1,1282.02,15,1089.72,299.67
+ORD-2026-2122,2026-02-27,Feb,2,Q1,CUST-1034,Meera Deshmukh,Consumer,West,Mumbai,Apparel,Denim Jacket,3,2364.12,0,7092.36,2482.33
+ORD-2026-2123,2026-04-20,Apr,4,Q2,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Office Supplies,Laser Printer,2,11928.15,0,23856.3,4532.7
+ORD-2026-2124,2026-11-24,Nov,11,Q4,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Home & Kitchen,Electric Kettle,3,1541.9,5,4394.42,1208.47
+ORD-2026-2125,2026-12-24,Dec,12,Q4,CUST-1019,Nikhil Rao,Consumer,South,Hyderabad,Home & Kitchen,Air Fryer 4L,1,5598.76,5,5318.82,1303.11
+ORD-2026-2126,2026-09-28,Sep,9,Q3,CUST-1035,Priya Mehta,Consumer,North,Delhi,Office Supplies,Laser Printer,2,11767.96,0,23535.92,4471.82
+ORD-2026-2127,2026-12-10,Dec,12,Q4,CUST-1074,Priya Reddy,Consumer,West,Pune,Home & Kitchen,LED Desk Lamp,2,1398.21,5,2656.6,836.83
+ORD-2026-2128,2026-06-07,Jun,6,Q2,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Home & Kitchen,LED Desk Lamp,4,1463.8,0,5855.2,1990.77
+ORD-2026-2129,2026-01-01,Jan,1,Q1,CUST-1052,Riya Deshmukh,Consumer,South,Bengaluru,Office Supplies,Ergonomic Chair,3,8209.59,5,23397.33,5264.4
+ORD-2026-2130,2026-07-07,Jul,7,Q3,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Electronics,Mechanical Keyboard,1,3921.06,5,3725.01,949.88
+ORD-2026-2131,2026-02-19,Feb,2,Q1,CUST-1087,Sneha Bansal,Small Business,South,Chennai,Apparel,Formal Shirt,1,1264.65,10,1138.19,352.84
+ORD-2026-2132,2026-07-24,Jul,7,Q3,CUST-1044,Sneha Nair,Corporate,South,Hyderabad,Electronics,27-inch 4K Monitor,5,14798.66,10,66593.97,12652.85
+ORD-2026-2133,2026-08-14,Aug,8,Q3,CUST-1087,Sneha Bansal,Small Business,South,Chennai,Apparel,Formal Shirt,2,1282.78,10,2309.0,715.79
+ORD-2026-2134,2026-11-05,Nov,11,Q4,CUST-1117,Karan Joshi,Corporate,East,Bhubaneswar,Electronics,Smart Watch,3,5024.1,15,12811.45,2370.12
+ORD-2026-2135,2026-05-31,May,5,Q2,CUST-1067,Meera Bansal,Small Business,North,Jaipur,Home & Kitchen,Ceramic Dinner Set,3,2599.89,10,7019.7,1895.32
+ORD-2026-2136,2026-03-10,Mar,3,Q1,CUST-1055,Sneha Mehta,Consumer,North,Chandigarh,Electronics,Mechanical Keyboard,1,4118.5,15,3500.72,717.65
+ORD-2026-2137,2026-12-06,Dec,12,Q4,CUST-1083,Neha Menon,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,2,4168.6,10,7503.48,1725.8
+ORD-2026-2138,2026-03-20,Mar,3,Q1,CUST-1008,Ananya Bansal,Small Business,South,Hyderabad,Home & Kitchen,LED Desk Lamp,1,1443.4,5,1371.23,431.94
+ORD-2026-2139,2026-07-16,Jul,7,Q3,CUST-1093,Neha Menon,Corporate,West,Pune,Electronics,Portable SSD 1TB,3,7650.67,10,20656.81,3511.66
+ORD-2026-2140,2026-03-25,Mar,3,Q1,CUST-1002,Ananya Kaur,Consumer,South,Chennai,Apparel,Cotton Kurta Set,2,1543.91,0,3087.82,1173.37
+ORD-2026-2141,2026-10-13,Oct,10,Q4,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Office Supplies,Laser Printer,1,12454.57,5,11831.84,1952.25
+ORD-2026-2142,2026-09-10,Sep,9,Q3,CUST-1017,Divya Menon,Corporate,North,Delhi,Electronics,Mechanical Keyboard,5,4075.56,5,19358.91,4936.52
+ORD-2026-2143,2026-11-04,Nov,11,Q4,CUST-1075,Neha Verma,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer Set,1,1265.9,10,1139.31,341.79
+ORD-2026-2144,2026-01-08,Jan,1,Q1,CUST-1107,Arjun Agarwal,Consumer,West,Pune,Apparel,Formal Shirt,1,1325.13,10,1192.62,369.71
+ORD-2026-2145,2026-01-08,Jan,1,Q1,CUST-1109,Aarav Joshi,Small Business,West,Mumbai,Apparel,Formal Shirt,1,1338.99,0,1338.99,482.04
+ORD-2026-2146,2026-10-21,Oct,10,Q4,CUST-1044,Sneha Nair,Corporate,South,Hyderabad,Electronics,27-inch 4K Monitor,3,16165.07,10,43645.69,8292.68
+ORD-2026-2147,2026-10-06,Oct,10,Q4,CUST-1005,Sneha Chauhan,Consumer,North,Chandigarh,Office Supplies,Standing Desk,1,18110.39,15,15393.83,2078.17
+ORD-2026-2148,2026-11-27,Nov,11,Q4,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Electronics,27-inch 4K Monitor,5,15268.83,10,68709.74,13054.85
+ORD-2026-2149,2026-05-18,May,5,Q2,CUST-1085,Pooja Joshi,Consumer,West,Pune,Home & Kitchen,Electric Kettle,1,1527.37,5,1451.0,399.02
+ORD-2026-2150,2026-11-11,Nov,11,Q4,CUST-1042,Rahul Gupta,Consumer,South,Bengaluru,Apparel,Running Sneakers,2,3058.64,10,5505.55,1541.55
+ORD-2026-2151,2026-11-26,Nov,11,Q4,CUST-1100,Pooja Kulkarni,Consumer,West,Mumbai,Electronics,Portable SSD 1TB,1,7195.36,0,7195.36,1582.98
+ORD-2026-2152,2026-11-11,Nov,11,Q4,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Electronics,Wireless Earbuds,3,2578.18,0,7734.54,2320.36
+ORD-2026-2153,2026-06-06,Jun,6,Q2,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Electronics,Mechanical Keyboard,5,3857.56,5,18323.41,4672.47
+ORD-2026-2154,2026-08-01,Aug,8,Q3,CUST-1080,Neha Malhotra,Corporate,West,Ahmedabad,Electronics,Mechanical Keyboard,3,3822.69,5,10894.67,2778.14
+ORD-2026-2155,2026-05-20,May,5,Q2,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Home & Kitchen,Ceramic Dinner Set,1,2609.48,5,2479.01,731.31
+ORD-2026-2156,2026-05-06,May,5,Q2,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Electronics,27-inch 4K Monitor,3,15211.47,0,45634.41,10952.26
+ORD-2026-2157,2026-11-20,Nov,11,Q4,CUST-1013,Siddharth Nair,Consumer,South,Chennai,Office Supplies,Standing Desk,1,18478.71,15,15706.9,2120.43
+ORD-2026-2158,2026-10-02,Oct,10,Q4,CUST-1043,Rahul Kulkarni,Corporate,West,Pune,Home & Kitchen,Ceramic Dinner Set,2,2463.92,10,4435.06,1197.47
+ORD-2026-2159,2026-04-20,Apr,4,Q2,CUST-1060,Nikhil Joshi,Consumer,West,Mumbai,Apparel,Denim Jacket,2,2397.8,10,4316.04,1294.81
+ORD-2026-2160,2026-06-27,Jun,6,Q2,CUST-1078,Aditya Reddy,Consumer,North,Chandigarh,Electronics,Portable SSD 1TB,1,7445.57,10,6701.01,1139.17
+ORD-2026-2161,2026-10-03,Oct,10,Q4,CUST-1091,Siddharth Agarwal,Corporate,North,Jaipur,Apparel,Cotton Kurta Set,2,1551.85,0,3103.7,1179.41
+ORD-2026-2162,2026-08-02,Aug,8,Q3,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Apparel,Formal Shirt,1,1320.13,15,1122.11,319.8
+ORD-2026-2163,2026-12-21,Dec,12,Q4,CUST-1092,Neha Sharma,Small Business,North,Chandigarh,Apparel,Denim Jacket,1,2514.82,10,2263.34,679.0
+ORD-2026-2164,2026-10-18,Oct,10,Q4,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Office Supplies,Ergonomic Chair,2,8332.09,15,14164.55,2478.8
+ORD-2026-2165,2026-11-30,Nov,11,Q4,CUST-1035,Priya Mehta,Consumer,North,Delhi,Home & Kitchen,LED Desk Lamp,1,1426.85,5,1355.51,426.99
+ORD-2026-2166,2026-05-05,May,5,Q2,CUST-1006,Simran Sharma,Small Business,East,Bhubaneswar,Home & Kitchen,Ceramic Dinner Set,3,2487.12,10,6715.22,1813.11
+ORD-2026-2167,2026-12-20,Dec,12,Q4,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Electronics,Smart Watch,1,4859.86,0,4859.86,1263.56
+ORD-2026-2168,2026-07-22,Jul,7,Q3,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Electronics,Wireless Earbuds,2,2418.77,0,4837.54,1451.26
+ORD-2026-2169,2026-03-22,Mar,3,Q1,CUST-1085,Pooja Joshi,Consumer,West,Pune,Office Supplies,Laser Printer,1,12523.79,10,11271.41,1578.0
+ORD-2026-2170,2026-08-30,Aug,8,Q3,CUST-1044,Sneha Nair,Corporate,South,Hyderabad,Home & Kitchen,Electric Kettle,3,1551.09,10,4187.94,1046.98
+ORD-2026-2171,2026-04-09,Apr,4,Q2,CUST-1041,Siddharth Bansal,Corporate,West,Pune,Office Supplies,Desk Organizer Set,2,1244.49,0,2488.98,871.14
+ORD-2026-2172,2026-10-25,Oct,10,Q4,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Office Supplies,Desk Organizer Set,3,1302.03,5,3710.79,1206.01
+ORD-2026-2173,2026-12-12,Dec,12,Q4,CUST-1114,Vikram Pillai,Small Business,South,Chennai,Home & Kitchen,Electric Kettle,2,1446.84,5,2749.0,755.97
+ORD-2026-2174,2026-10-24,Oct,10,Q4,CUST-1108,Priya Iyer,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,2,3855.02,5,7324.54,1867.76
+ORD-2026-2175,2026-05-15,May,5,Q2,CUST-1005,Sneha Chauhan,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,1,2478.75,15,2106.94,474.06
+ORD-2026-2176,2026-10-04,Oct,10,Q4,CUST-1018,Pooja Nair,Small Business,South,Hyderabad,Electronics,27-inch 4K Monitor,1,15783.02,10,14204.72,2698.9
+ORD-2026-2177,2026-05-26,May,5,Q2,CUST-1062,Aditya Reddy,Consumer,South,Bengaluru,Apparel,Cotton Kurta Set,1,1677.2,0,1677.2,637.34
+ORD-2026-2178,2026-02-20,Feb,2,Q1,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Electronics,Wireless Earbuds,2,2397.6,15,4075.92,917.08
+ORD-2026-2179,2026-05-28,May,5,Q2,CUST-1026,Aditya Iyer,Consumer,North,Delhi,Apparel,Cotton Kurta Set,1,1640.72,5,1558.68,553.33
+ORD-2026-2180,2026-09-10,Sep,9,Q3,CUST-1036,Kavya Bansal,Consumer,South,Chennai,Home & Kitchen,LED Desk Lamp,2,1347.79,0,2695.58,916.5
+ORD-2026-2181,2026-09-23,Sep,9,Q3,CUST-1039,Aditya Patel,Small Business,West,Pune,Electronics,Portable SSD 1TB,2,7704.9,0,15409.8,3390.16
+ORD-2026-2182,2026-08-30,Aug,8,Q3,CUST-1075,Neha Verma,Consumer,West,Ahmedabad,Electronics,27-inch 4K Monitor,1,15414.08,10,13872.67,2635.81
+ORD-2026-2183,2026-11-28,Nov,11,Q4,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Office Supplies,Desk Organizer Set,4,1352.84,5,5140.79,1670.76
+ORD-2026-2184,2026-02-25,Feb,2,Q1,CUST-1111,Divya Sen,Consumer,South,Chennai,Office Supplies,Ergonomic Chair,1,8707.91,0,8707.91,2176.98
+ORD-2026-2185,2026-11-15,Nov,11,Q4,CUST-1093,Neha Menon,Corporate,West,Pune,Electronics,Smart Watch,3,5159.02,5,14703.21,3455.25
+ORD-2026-2186,2026-08-21,Aug,8,Q3,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Office Supplies,Laser Printer,2,12572.62,5,23887.98,3941.52
+ORD-2026-2187,2026-07-18,Jul,7,Q3,CUST-1062,Aditya Reddy,Consumer,South,Bengaluru,Office Supplies,Ergonomic Chair,1,8760.24,10,7884.22,1576.84
+ORD-2026-2188,2026-05-04,May,5,Q2,CUST-1110,Ananya Rao,Consumer,South,Bengaluru,Home & Kitchen,Electric Kettle,1,1435.07,5,1363.32,374.91
+ORD-2026-2189,2026-12-14,Dec,12,Q4,CUST-1063,Aarav Iyer,Consumer,West,Pune,Electronics,Mechanical Keyboard,1,3918.03,10,3526.23,811.03
+ORD-2026-2190,2026-12-18,Dec,12,Q4,CUST-1085,Pooja Joshi,Consumer,West,Pune,Home & Kitchen,Electric Kettle,1,1537.29,10,1383.56,345.89
+ORD-2026-2191,2026-08-12,Aug,8,Q3,CUST-1047,Kabir Bansal,Corporate,East,Bhubaneswar,Electronics,Portable SSD 1TB,2,7652.52,5,14539.79,2835.26
+ORD-2026-2192,2026-05-23,May,5,Q2,CUST-1010,Karan Deshmukh,Consumer,West,Mumbai,Office Supplies,Standing Desk,1,17486.87,10,15738.18,2518.11
+ORD-2026-2193,2026-04-30,Apr,4,Q2,CUST-1098,Nikhil Deshmukh,Consumer,North,Jaipur,Home & Kitchen,Electric Kettle,2,1567.69,15,2665.07,599.64
+ORD-2026-2194,2026-12-19,Dec,12,Q4,CUST-1112,Kavya Pillai,Consumer,North,Jaipur,Apparel,Formal Shirt,3,1361.84,5,3881.24,1300.22
+ORD-2026-2195,2026-03-21,Mar,3,Q1,CUST-1081,Pooja Rao,Consumer,South,Hyderabad,Electronics,27-inch 4K Monitor,3,16065.45,10,43376.72,8241.58
+ORD-2026-2196,2026-05-29,May,5,Q2,CUST-1119,Meera Sen,Corporate,West,Mumbai,Home & Kitchen,Ceramic Dinner Set,2,2585.2,15,4394.84,1076.74
+ORD-2026-2197,2026-10-25,Oct,10,Q4,CUST-1004,Nikhil Rao,Consumer,East,Bhubaneswar,Office Supplies,Desk Organizer Set,1,1352.31,10,1217.08,365.12
+ORD-2026-2198,2026-12-23,Dec,12,Q4,CUST-1031,Riya Malhotra,Consumer,South,Hyderabad,Office Supplies,Standing Desk,3,17370.12,10,46899.32,7503.89
+ORD-2026-2199,2026-05-01,May,5,Q2,CUST-1055,Sneha Mehta,Consumer,North,Chandigarh,Apparel,Denim Jacket,1,2504.16,0,2504.16,876.46
+ORD-2026-2200,2026-09-28,Sep,9,Q3,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Office Supplies,Standing Desk,2,18012.8,5,34224.32,6331.5
+ORD-2026-2201,2026-05-22,May,5,Q2,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Office Supplies,Laser Printer,4,11937.53,5,45362.61,7484.83
+ORD-2026-2202,2026-07-03,Jul,7,Q3,CUST-1100,Pooja Kulkarni,Consumer,West,Mumbai,Electronics,Wireless Earbuds,1,2433.04,0,2433.04,729.91
+ORD-2026-2203,2026-04-08,Apr,4,Q2,CUST-1018,Pooja Nair,Small Business,South,Hyderabad,Electronics,Smart Watch,3,4876.61,5,13898.34,3266.11
+ORD-2026-2204,2026-06-13,Jun,6,Q2,CUST-1087,Sneha Bansal,Small Business,South,Chennai,Apparel,Cotton Kurta Set,3,1641.89,10,4433.1,1462.92
+ORD-2026-2205,2026-02-21,Feb,2,Q1,CUST-1047,Kabir Bansal,Corporate,East,Bhubaneswar,Home & Kitchen,LED Desk Lamp,2,1460.6,0,2921.2,993.21
+ORD-2026-2206,2026-12-21,Dec,12,Q4,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Electronics,Smart Watch,3,5228.84,0,15686.52,4078.5
+ORD-2026-2207,2026-09-11,Sep,9,Q3,CUST-1093,Neha Menon,Corporate,West,Pune,Apparel,Denim Jacket,4,2433.37,5,9246.81,3005.21
+ORD-2026-2208,2026-01-11,Jan,1,Q1,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Office Supplies,Standing Desk,3,18389.44,5,52409.9,9695.83
+ORD-2026-2209,2026-07-30,Jul,7,Q3,CUST-1094,Nikhil Rao,Consumer,North,Chandigarh,Electronics,Portable SSD 1TB,2,7634.84,10,13742.71,2336.26
+ORD-2026-2210,2026-02-25,Feb,2,Q1,CUST-1017,Divya Menon,Corporate,North,Delhi,Home & Kitchen,Air Fryer 4L,2,5246.92,15,8919.76,1739.35
+ORD-2026-2211,2026-10-13,Oct,10,Q4,CUST-1103,Siddharth Deshmukh,Corporate,North,Chandigarh,Home & Kitchen,Air Fryer 4L,4,5539.47,10,19942.09,4387.26
+ORD-2026-2212,2026-11-07,Nov,11,Q4,CUST-1036,Kavya Bansal,Consumer,South,Chennai,Home & Kitchen,Electric Kettle,1,1436.44,0,1436.44,430.93
+ORD-2026-2213,2026-05-01,May,5,Q2,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Office Supplies,Standing Desk,1,17691.68,15,15037.93,2030.12
+ORD-2026-2214,2026-01-09,Jan,1,Q1,CUST-1018,Pooja Nair,Small Business,South,Hyderabad,Office Supplies,Laser Printer,1,12171.88,5,11563.29,1907.94
+ORD-2026-2215,2026-06-28,Jun,6,Q2,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Electronics,Mechanical Keyboard,3,3823.35,10,10323.05,2374.3
+ORD-2026-2216,2026-11-26,Nov,11,Q4,CUST-1017,Divya Menon,Corporate,North,Delhi,Office Supplies,Desk Organizer Set,4,1359.37,15,4621.86,1271.01
+ORD-2026-2217,2026-11-01,Nov,11,Q4,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Electronics,Portable SSD 1TB,4,7784.23,0,31136.92,6850.12
+ORD-2026-2218,2026-02-26,Feb,2,Q1,CUST-1089,Ananya Reddy,Consumer,North,Jaipur,Electronics,27-inch 4K Monitor,1,15482.47,5,14708.35,3162.3
+ORD-2026-2219,2026-03-12,Mar,3,Q1,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Electronics,Portable SSD 1TB,5,7190.0,10,32355.0,5500.35
+ORD-2026-2220,2026-09-02,Sep,9,Q3,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Apparel,Denim Jacket,3,2413.06,10,6515.26,1954.58
+ORD-2026-2221,2026-07-01,Jul,7,Q3,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Office Supplies,Desk Organizer Set,1,1259.05,15,1070.19,294.3
+ORD-2026-2222,2026-06-21,Jun,6,Q2,CUST-1117,Karan Joshi,Corporate,East,Bhubaneswar,Apparel,Running Sneakers,2,2979.21,10,5362.58,1501.52
+ORD-2026-2223,2026-02-25,Feb,2,Q1,CUST-1039,Aditya Patel,Small Business,West,Pune,Office Supplies,Standing Desk,1,18538.09,0,18538.09,3893.0
+ORD-2026-2224,2026-03-23,Mar,3,Q1,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Apparel,Cotton Kurta Set,3,1562.94,5,4454.38,1581.3
+ORD-2026-2225,2026-04-15,Apr,4,Q2,CUST-1114,Vikram Pillai,Small Business,South,Chennai,Home & Kitchen,Air Fryer 4L,4,5479.21,10,19725.16,4339.54
+ORD-2026-2226,2026-11-05,Nov,11,Q4,CUST-1060,Nikhil Joshi,Consumer,West,Mumbai,Electronics,Wireless Earbuds,1,2486.9,10,2238.21,559.55
+ORD-2026-2227,2026-04-19,Apr,4,Q2,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Electronics,Mechanical Keyboard,3,3834.26,10,10352.5,2381.08
+ORD-2026-2228,2026-07-14,Jul,7,Q3,CUST-1019,Nikhil Rao,Consumer,South,Hyderabad,Home & Kitchen,Air Fryer 4L,2,5493.06,10,9887.51,2175.25
+ORD-2026-2229,2026-01-19,Jan,1,Q1,CUST-1061,Pooja Malhotra,Small Business,North,Chandigarh,Electronics,27-inch 4K Monitor,2,15323.8,10,27582.84,5240.74
+ORD-2026-2230,2026-04-15,Apr,4,Q2,CUST-1008,Ananya Bansal,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer 4L,3,5480.51,10,14797.38,3255.42
+ORD-2026-2231,2026-02-17,Feb,2,Q1,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Electronics,Smart Watch,1,5078.66,0,5078.66,1320.45
+ORD-2026-2232,2026-12-20,Dec,12,Q4,CUST-1109,Aarav Joshi,Small Business,West,Mumbai,Apparel,Cotton Kurta Set,1,1592.01,0,1592.01,604.96
+ORD-2026-2233,2026-05-07,May,5,Q2,CUST-1043,Rahul Kulkarni,Corporate,West,Pune,Electronics,27-inch 4K Monitor,2,15228.39,0,30456.78,7309.63
+ORD-2026-2234,2026-11-11,Nov,11,Q4,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Home & Kitchen,Ceramic Dinner Set,2,2564.43,5,4872.42,1437.36
+ORD-2026-2235,2026-10-28,Oct,10,Q4,CUST-1112,Kavya Pillai,Consumer,North,Jaipur,Apparel,Running Sneakers,2,2972.26,10,5350.07,1498.02
+ORD-2026-2236,2026-04-27,Apr,4,Q2,CUST-1055,Sneha Mehta,Consumer,North,Chandigarh,Home & Kitchen,LED Desk Lamp,1,1368.46,5,1300.04,409.51
+ORD-2026-2237,2026-09-04,Sep,9,Q3,CUST-1026,Aditya Iyer,Consumer,North,Delhi,Electronics,Portable SSD 1TB,1,7414.01,10,6672.61,1134.34
+ORD-2026-2238,2026-04-01,Apr,4,Q2,CUST-1031,Riya Malhotra,Consumer,South,Hyderabad,Home & Kitchen,Ceramic Dinner Set,3,2580.96,0,7742.88,2477.72
+ORD-2026-2239,2026-04-15,Apr,4,Q2,CUST-1085,Pooja Joshi,Consumer,West,Pune,Office Supplies,Desk Organizer Set,2,1270.6,5,2414.14,784.6
+ORD-2026-2240,2026-01-09,Jan,1,Q1,CUST-1028,Kabir Patel,Corporate,South,Hyderabad,Electronics,Mechanical Keyboard,4,3898.83,0,15595.32,4366.69
+ORD-2026-2241,2026-02-06,Feb,2,Q1,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Electronics,Smart Watch,1,5100.38,10,4590.34,963.97
+ORD-2026-2242,2026-06-20,Jun,6,Q2,CUST-1112,Kavya Pillai,Consumer,North,Jaipur,Electronics,Wireless Earbuds,1,2548.64,10,2293.78,573.45
+ORD-2026-2243,2026-12-24,Dec,12,Q4,CUST-1093,Neha Menon,Corporate,West,Pune,Office Supplies,Desk Organizer Set,3,1327.5,10,3584.25,1075.27
+ORD-2026-2244,2026-01-07,Jan,1,Q1,CUST-1059,Pooja Kulkarni,Corporate,West,Mumbai,Office Supplies,Laser Printer,4,11751.44,10,42305.18,5922.73
+ORD-2026-2245,2026-10-29,Oct,10,Q4,CUST-1091,Siddharth Agarwal,Corporate,North,Jaipur,Apparel,Denim Jacket,3,2304.01,5,6566.43,2134.09
+ORD-2026-2246,2026-05-28,May,5,Q2,CUST-1040,Riya Verma,Consumer,West,Pune,Apparel,Formal Shirt,1,1302.75,0,1302.75,468.99
+ORD-2026-2247,2026-10-09,Oct,10,Q4,CUST-1120,Ananya Joshi,Consumer,South,Hyderabad,Home & Kitchen,LED Desk Lamp,1,1429.93,5,1358.43,427.91
+ORD-2026-2248,2026-07-27,Jul,7,Q3,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Apparel,Denim Jacket,1,2302.59,15,1957.2,538.23
+ORD-2026-2249,2026-03-26,Mar,3,Q1,CUST-1095,Ananya Pillai,Consumer,North,Delhi,Office Supplies,Standing Desk,1,18676.95,10,16809.26,2689.48
+ORD-2026-2250,2026-12-18,Dec,12,Q4,CUST-1015,Rahul Mehta,Consumer,South,Hyderabad,Home & Kitchen,Air Fryer 4L,3,5424.12,10,14645.12,3221.93
+ORD-2026-2251,2026-10-22,Oct,10,Q4,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Home & Kitchen,Ceramic Dinner Set,1,2600.59,5,2470.56,728.82
+ORD-2026-2252,2026-12-07,Dec,12,Q4,CUST-1015,Rahul Mehta,Consumer,South,Hyderabad,Electronics,Portable SSD 1TB,3,7365.36,10,19886.47,3380.7
+ORD-2026-2253,2026-02-25,Feb,2,Q1,CUST-1027,Kavya Agarwal,Consumer,South,Chennai,Apparel,Formal Shirt,1,1354.77,0,1354.77,487.72
+ORD-2026-2254,2026-05-18,May,5,Q2,CUST-1025,Simran Mehta,Corporate,North,Chandigarh,Electronics,Wireless Earbuds,3,2422.46,10,6540.64,1635.16
+ORD-2026-2255,2026-08-19,Aug,8,Q3,CUST-1004,Nikhil Rao,Consumer,East,Bhubaneswar,Apparel,Denim Jacket,1,2383.59,10,2145.23,643.57
+ORD-2026-2256,2026-01-07,Jan,1,Q1,CUST-1083,Neha Menon,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,4111.16,10,3700.04,851.01
+ORD-2026-2257,2026-07-21,Jul,7,Q3,CUST-1037,Sneha Menon,Small Business,North,Chandigarh,Electronics,Mechanical Keyboard,3,4192.91,15,10691.92,2191.84
+ORD-2026-2258,2026-03-31,Mar,3,Q1,CUST-1051,Ananya Pillai,Consumer,North,Delhi,Electronics,27-inch 4K Monitor,3,14906.96,5,42484.84,9134.24
+ORD-2026-2259,2026-04-09,Apr,4,Q2,CUST-1062,Aditya Reddy,Consumer,South,Bengaluru,Apparel,Formal Shirt,1,1304.88,5,1239.64,415.28
+ORD-2026-2260,2026-09-17,Sep,9,Q3,CUST-1114,Vikram Pillai,Small Business,South,Chennai,Office Supplies,Laser Printer,2,11655.3,5,22145.07,3653.94
+ORD-2026-2261,2026-01-15,Jan,1,Q1,CUST-1108,Priya Iyer,Consumer,West,Mumbai,Apparel,Cotton Kurta Set,2,1545.77,5,2936.96,1042.62
+ORD-2026-2262,2026-05-20,May,5,Q2,CUST-1063,Aarav Iyer,Consumer,West,Pune,Home & Kitchen,Ceramic Dinner Set,1,2418.75,10,2176.88,587.76
+ORD-2026-2263,2026-07-22,Jul,7,Q3,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Electronics,Portable SSD 1TB,3,7302.29,10,19716.18,3351.75
+ORD-2026-2264,2026-11-29,Nov,11,Q4,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Electronics,Portable SSD 1TB,1,7271.1,5,6907.55,1346.97
+ORD-2026-2265,2026-03-31,Mar,3,Q1,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Home & Kitchen,LED Desk Lamp,3,1372.02,5,3910.26,1231.73
+ORD-2026-2266,2026-01-06,Jan,1,Q1,CUST-1049,Nikhil Rao,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer 4L,2,5323.5,5,10114.65,2478.09
+ORD-2026-2267,2026-01-11,Jan,1,Q1,CUST-1120,Ananya Joshi,Consumer,South,Hyderabad,Electronics,Smart Watch,1,5051.15,10,4546.03,954.67
+ORD-2026-2268,2026-11-28,Nov,11,Q4,CUST-1042,Rahul Gupta,Consumer,South,Bengaluru,Electronics,Mechanical Keyboard,1,3967.4,0,3967.4,1110.87
+ORD-2026-2269,2026-09-26,Sep,9,Q3,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Apparel,Running Sneakers,1,3004.55,0,3004.55,991.5
+ORD-2026-2270,2026-11-30,Nov,11,Q4,CUST-1060,Nikhil Joshi,Consumer,West,Mumbai,Home & Kitchen,LED Desk Lamp,1,1436.58,0,1436.58,488.44
+ORD-2026-2271,2026-09-15,Sep,9,Q3,CUST-1045,Arjun Patel,Small Business,South,Chennai,Electronics,Smart Watch,3,4942.05,0,14826.15,3854.8
+ORD-2026-2272,2026-05-16,May,5,Q2,CUST-1106,Rohan Sharma,Corporate,West,Pune,Electronics,Smart Watch,3,5118.82,10,13820.81,2902.37
+ORD-2026-2273,2026-06-21,Jun,6,Q2,CUST-1106,Rohan Sharma,Corporate,West,Pune,Electronics,Smart Watch,5,4963.31,10,22334.9,4690.33
+ORD-2026-2274,2026-10-14,Oct,10,Q4,CUST-1013,Siddharth Nair,Consumer,South,Chennai,Apparel,Cotton Kurta Set,2,1529.19,10,2752.54,908.34
+ORD-2026-2275,2026-10-07,Oct,10,Q4,CUST-1038,Arjun Patel,Corporate,East,Kolkata,Electronics,27-inch 4K Monitor,5,14863.19,5,70600.15,15179.03
+ORD-2026-2276,2026-12-22,Dec,12,Q4,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Office Supplies,Ergonomic Chair,2,8442.91,5,16041.53,3609.34
+ORD-2026-2277,2026-03-20,Mar,3,Q1,CUST-1009,Sneha Sen,Consumer,South,Bengaluru,Electronics,Smart Watch,2,5201.16,0,10402.32,2704.6
+ORD-2026-2278,2026-06-13,Jun,6,Q2,CUST-1119,Meera Sen,Corporate,West,Mumbai,Apparel,Formal Shirt,2,1237.12,0,2474.24,890.73
+ORD-2026-2279,2026-12-06,Dec,12,Q4,CUST-1073,Rohan Rao,Consumer,East,Kolkata,Electronics,27-inch 4K Monitor,1,15054.8,10,13549.32,2574.37
+ORD-2026-2280,2026-04-15,Apr,4,Q2,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Home & Kitchen,LED Desk Lamp,3,1465.79,0,4397.37,1495.11
+ORD-2026-2281,2026-03-26,Mar,3,Q1,CUST-1079,Kabir Kulkarni,Consumer,North,Chandigarh,Office Supplies,Desk Organizer Set,1,1261.72,10,1135.55,340.66
+ORD-2026-2282,2026-09-09,Sep,9,Q3,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Home & Kitchen,Air Fryer 4L,2,5441.85,10,9795.33,2154.97
+ORD-2026-2283,2026-07-16,Jul,7,Q3,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Apparel,Cotton Kurta Set,2,1674.32,15,2846.34,868.13
+ORD-2026-2284,2026-09-09,Sep,9,Q3,CUST-1018,Pooja Nair,Small Business,South,Hyderabad,Electronics,27-inch 4K Monitor,3,16034.84,0,48104.52,11545.08
+ORD-2026-2285,2026-12-13,Dec,12,Q4,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Office Supplies,Desk Organizer Set,3,1292.24,5,3682.88,1196.94
+ORD-2026-2286,2026-05-30,May,5,Q2,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Electronics,Portable SSD 1TB,2,7828.51,15,13308.47,1929.73
+ORD-2026-2287,2026-10-29,Oct,10,Q4,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Apparel,Cotton Kurta Set,4,1557.96,5,5920.25,2101.69
+ORD-2026-2288,2026-07-11,Jul,7,Q3,CUST-1003,Kavya Rao,Corporate,South,Chennai,Home & Kitchen,Air Fryer 4L,3,5391.65,5,15366.2,3764.72
+ORD-2026-2289,2026-01-27,Jan,1,Q1,CUST-1096,Arjun Rao,Corporate,West,Ahmedabad,Home & Kitchen,Air Fryer 4L,3,5416.11,0,16248.33,4387.05
+ORD-2026-2290,2026-05-19,May,5,Q2,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Home & Kitchen,Air Fryer 4L,2,5494.01,0,10988.02,2966.77
+ORD-2026-2291,2026-08-14,Aug,8,Q3,CUST-1094,Nikhil Rao,Consumer,North,Chandigarh,Office Supplies,Laser Printer,1,12106.97,5,11501.62,1897.77
+ORD-2026-2292,2026-05-15,May,5,Q2,CUST-1092,Neha Sharma,Small Business,North,Chandigarh,Home & Kitchen,Ceramic Dinner Set,3,2382.59,10,6432.99,1736.91
+ORD-2026-2293,2026-06-05,Jun,6,Q2,CUST-1040,Riya Verma,Consumer,West,Pune,Home & Kitchen,LED Desk Lamp,2,1417.82,0,2835.64,964.12
+ORD-2026-2294,2026-09-01,Sep,9,Q3,CUST-1031,Riya Malhotra,Consumer,South,Hyderabad,Office Supplies,Laser Printer,1,11473.76,5,10900.07,1798.51
+ORD-2026-2295,2026-11-19,Nov,11,Q4,CUST-1092,Neha Sharma,Small Business,North,Chandigarh,Office Supplies,Desk Organizer Set,2,1267.8,5,2408.82,782.87
+ORD-2026-2296,2026-02-10,Feb,2,Q1,CUST-1089,Ananya Reddy,Consumer,North,Jaipur,Apparel,Denim Jacket,2,2476.51,5,4705.37,1529.25
+ORD-2026-2297,2026-06-09,Jun,6,Q2,CUST-1052,Riya Deshmukh,Consumer,South,Bengaluru,Apparel,Denim Jacket,1,2460.29,10,2214.26,664.28
+ORD-2026-2298,2026-07-23,Jul,7,Q3,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Electronics,Mechanical Keyboard,5,3900.76,5,18528.61,4724.8
+ORD-2026-2299,2026-10-19,Oct,10,Q4,CUST-1054,Siddharth Chauhan,Small Business,South,Bengaluru,Electronics,27-inch 4K Monitor,2,15662.37,0,31324.74,7517.94
+ORD-2026-2300,2026-10-14,Oct,10,Q4,CUST-1063,Aarav Iyer,Consumer,West,Pune,Home & Kitchen,Ceramic Dinner Set,1,2435.85,10,2192.26,591.91
+ORD-2026-2301,2026-10-31,Oct,10,Q4,CUST-1077,Aarav Mehta,Consumer,South,Hyderabad,Apparel,Denim Jacket,2,2371.55,15,4031.64,1108.7
+ORD-2026-2302,2026-03-04,Mar,3,Q1,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Office Supplies,Standing Desk,3,18481.75,10,49900.72,7984.12
+ORD-2026-2303,2026-10-04,Oct,10,Q4,CUST-1099,Ananya Deshmukh,Consumer,East,Kolkata,Electronics,27-inch 4K Monitor,2,15678.04,5,29788.28,6404.48
+ORD-2026-2304,2026-09-29,Sep,9,Q3,CUST-1076,Rahul Reddy,Consumer,East,Kolkata,Office Supplies,Desk Organizer Set,1,1243.14,0,1243.14,435.1
+ORD-2026-2305,2026-10-24,Oct,10,Q4,CUST-1076,Rahul Reddy,Consumer,East,Kolkata,Electronics,Wireless Earbuds,1,2596.34,0,2596.34,778.9
+ORD-2026-2306,2026-05-28,May,5,Q2,CUST-1062,Aditya Reddy,Consumer,South,Bengaluru,Office Supplies,Ergonomic Chair,1,8787.56,0,8787.56,2196.89
+ORD-2026-2307,2026-04-09,Apr,4,Q2,CUST-1064,Rohan Verma,Corporate,North,Jaipur,Office Supplies,Standing Desk,2,18191.81,10,32745.26,5239.24
+ORD-2026-2308,2026-05-23,May,5,Q2,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Electronics,27-inch 4K Monitor,3,15301.91,10,41315.16,7849.88
+ORD-2026-2309,2026-05-16,May,5,Q2,CUST-1068,Ananya Patel,Corporate,West,Pune,Office Supplies,Desk Organizer Set,4,1295.25,10,4662.9,1398.87
+ORD-2026-2310,2026-07-15,Jul,7,Q3,CUST-1101,Priya Menon,Corporate,North,Delhi,Electronics,Portable SSD 1TB,4,7294.49,5,27719.06,5405.22
+ORD-2026-2311,2026-10-28,Oct,10,Q4,CUST-1038,Arjun Patel,Corporate,East,Kolkata,Electronics,Portable SSD 1TB,4,7756.67,0,31026.68,6825.87
+ORD-2026-2312,2026-12-04,Dec,12,Q4,CUST-1111,Divya Sen,Consumer,South,Chennai,Apparel,Cotton Kurta Set,1,1607.42,0,1607.42,610.82
+ORD-2026-2313,2026-06-19,Jun,6,Q2,CUST-1035,Priya Mehta,Consumer,North,Delhi,Electronics,Wireless Earbuds,3,2562.33,10,6918.29,1729.57
+ORD-2026-2314,2026-02-20,Feb,2,Q1,CUST-1111,Divya Sen,Consumer,South,Chennai,Electronics,Smart Watch,1,4808.29,5,4567.88,1073.45
+ORD-2026-2315,2026-05-02,May,5,Q2,CUST-1004,Nikhil Rao,Consumer,East,Bhubaneswar,Home & Kitchen,Electric Kettle,1,1527.18,0,1527.18,458.15
+ORD-2026-2316,2026-10-01,Oct,10,Q4,CUST-1078,Aditya Reddy,Consumer,North,Chandigarh,Apparel,Denim Jacket,3,2496.19,15,6365.28,1750.45
+ORD-2026-2317,2026-10-02,Oct,10,Q4,CUST-1068,Ananya Patel,Corporate,West,Pune,Apparel,Running Sneakers,3,2914.84,15,7432.84,1895.37
+ORD-2026-2318,2026-12-05,Dec,12,Q4,CUST-1073,Rohan Rao,Consumer,East,Kolkata,Electronics,Mechanical Keyboard,1,4174.44,0,4174.44,1168.84
+ORD-2026-2319,2026-02-08,Feb,2,Q1,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Electronics,Portable SSD 1TB,1,7539.56,5,7162.58,1396.7
+ORD-2026-2320,2026-10-22,Oct,10,Q4,CUST-1076,Rahul Reddy,Consumer,East,Kolkata,Home & Kitchen,Air Fryer 4L,1,5419.17,10,4877.25,1073.0
+ORD-2026-2321,2026-09-28,Sep,9,Q3,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Electronics,Portable SSD 1TB,3,7847.69,15,20011.61,2901.68
+ORD-2026-2322,2026-07-31,Jul,7,Q3,CUST-1059,Pooja Kulkarni,Corporate,West,Mumbai,Apparel,Formal Shirt,4,1297.16,5,4929.21,1651.29
+ORD-2026-2323,2026-10-21,Oct,10,Q4,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Electronics,27-inch 4K Monitor,1,15385.83,5,14616.54,3142.56
+ORD-2026-2324,2026-10-06,Oct,10,Q4,CUST-1103,Siddharth Deshmukh,Corporate,North,Chandigarh,Home & Kitchen,Air Fryer 4L,5,5684.07,5,26999.33,6614.84
+ORD-2026-2325,2026-10-20,Oct,10,Q4,CUST-1104,Rohan Joshi,Consumer,West,Ahmedabad,Home & Kitchen,LED Desk Lamp,1,1331.63,10,1198.47,347.56
+ORD-2026-2326,2026-10-05,Oct,10,Q4,CUST-1052,Riya Deshmukh,Consumer,South,Bengaluru,Electronics,27-inch 4K Monitor,1,15884.74,10,14296.27,2716.29
+ORD-2026-2327,2026-11-15,Nov,11,Q4,CUST-1032,Meera Rao,Consumer,South,Chennai,Office Supplies,Standing Desk,2,17734.34,0,35468.68,7448.42
+ORD-2026-2328,2026-09-06,Sep,9,Q3,CUST-1007,Rohan Iyer,Corporate,North,Chandigarh,Home & Kitchen,Electric Kettle,3,1458.66,0,4375.98,1312.79
+ORD-2026-2329,2026-08-02,Aug,8,Q3,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Home & Kitchen,Ceramic Dinner Set,5,2509.38,10,11292.21,3048.9
+ORD-2026-2330,2026-02-15,Feb,2,Q1,CUST-1068,Ananya Patel,Corporate,West,Pune,Home & Kitchen,Electric Kettle,3,1526.61,5,4350.84,1196.48
+ORD-2026-2331,2026-03-19,Mar,3,Q1,CUST-1117,Karan Joshi,Corporate,East,Bhubaneswar,Electronics,Mechanical Keyboard,5,4009.37,10,18042.17,4149.7
+ORD-2026-2332,2026-03-24,Mar,3,Q1,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Apparel,Cotton Kurta Set,2,1624.06,5,3085.71,1095.43
+ORD-2026-2333,2026-12-17,Dec,12,Q4,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Electronics,27-inch 4K Monitor,2,15260.39,0,30520.78,7324.99
+ORD-2026-2334,2026-02-19,Feb,2,Q1,CUST-1028,Kabir Patel,Corporate,South,Hyderabad,Electronics,Smart Watch,3,5184.36,5,14775.43,3472.23
+ORD-2026-2335,2026-08-27,Aug,8,Q3,CUST-1015,Rahul Mehta,Consumer,South,Hyderabad,Office Supplies,Desk Organizer Set,1,1286.19,0,1286.19,450.17
+ORD-2026-2336,2026-01-30,Jan,1,Q1,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Office Supplies,Ergonomic Chair,1,8557.74,10,7701.97,1540.39
+ORD-2026-2337,2026-03-18,Mar,3,Q1,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Apparel,Formal Shirt,2,1312.8,5,2494.32,835.6
+ORD-2026-2338,2026-02-17,Feb,2,Q1,CUST-1108,Priya Iyer,Consumer,West,Mumbai,Apparel,Running Sneakers,1,2953.55,10,2658.2,744.3
+ORD-2026-2339,2026-03-28,Mar,3,Q1,CUST-1120,Ananya Joshi,Consumer,South,Hyderabad,Office Supplies,Standing Desk,2,17112.93,0,34225.86,7187.43
+ORD-2026-2340,2026-09-12,Sep,9,Q3,CUST-1084,Arjun Bansal,Consumer,East,Kolkata,Home & Kitchen,LED Desk Lamp,3,1385.96,10,3742.09,1085.21
+ORD-2026-2341,2026-10-15,Oct,10,Q4,CUST-1007,Rohan Iyer,Corporate,North,Chandigarh,Apparel,Cotton Kurta Set,5,1533.76,5,7285.36,2586.3
+ORD-2026-2342,2026-01-19,Jan,1,Q1,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Office Supplies,Standing Desk,3,17706.77,5,50464.29,9335.89
+ORD-2026-2343,2026-06-09,Jun,6,Q2,CUST-1084,Arjun Bansal,Consumer,East,Kolkata,Apparel,Running Sneakers,2,2987.34,0,5974.68,1971.64
+ORD-2026-2344,2026-10-26,Oct,10,Q4,CUST-1036,Kavya Bansal,Consumer,South,Chennai,Electronics,Portable SSD 1TB,3,7252.4,15,18493.62,2681.57
+ORD-2026-2345,2026-09-21,Sep,9,Q3,CUST-1001,Siddharth Gupta,Corporate,West,Mumbai,Apparel,Cotton Kurta Set,3,1585.3,0,4755.9,1807.24
+ORD-2026-2346,2026-08-14,Aug,8,Q3,CUST-1080,Neha Malhotra,Corporate,West,Ahmedabad,Electronics,27-inch 4K Monitor,2,15219.76,10,27395.57,5205.16
+ORD-2026-2347,2026-09-11,Sep,9,Q3,CUST-1061,Pooja Malhotra,Small Business,North,Chandigarh,Apparel,Cotton Kurta Set,4,1536.66,15,5224.64,1593.52
+ORD-2026-2348,2026-06-26,Jun,6,Q2,CUST-1010,Karan Deshmukh,Consumer,West,Mumbai,Home & Kitchen,Ceramic Dinner Set,1,2392.4,5,2272.78,670.47
+ORD-2026-2349,2026-08-26,Aug,8,Q3,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Apparel,Denim Jacket,1,2496.06,10,2246.45,673.93
+ORD-2026-2350,2026-08-03,Aug,8,Q3,CUST-1064,Rohan Verma,Corporate,North,Jaipur,Electronics,27-inch 4K Monitor,2,15572.65,10,28030.77,5325.85
+ORD-2026-2351,2026-11-06,Nov,11,Q4,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Electronics,Mechanical Keyboard,2,3901.54,0,7803.08,2184.86
+ORD-2026-2352,2026-10-02,Oct,10,Q4,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Electronics,Smart Watch,2,5123.93,5,9735.47,2287.84
+ORD-2026-2353,2026-10-15,Oct,10,Q4,CUST-1051,Ananya Pillai,Consumer,North,Delhi,Office Supplies,Desk Organizer Set,2,1279.23,0,2558.46,895.46
+ORD-2026-2354,2026-04-28,Apr,4,Q2,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Electronics,Portable SSD 1TB,1,7337.38,10,6603.64,1122.62
+ORD-2026-2355,2026-12-09,Dec,12,Q4,CUST-1005,Sneha Chauhan,Consumer,North,Chandigarh,Home & Kitchen,Air Fryer 4L,3,5570.44,15,14204.62,2769.9
+ORD-2026-2356,2026-07-09,Jul,7,Q3,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Office Supplies,Desk Organizer Set,1,1342.95,10,1208.65,362.6
+ORD-2026-2357,2026-11-14,Nov,11,Q4,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Electronics,27-inch 4K Monitor,1,15672.95,0,15672.95,3761.51
+ORD-2026-2358,2026-11-27,Nov,11,Q4,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Office Supplies,Standing Desk,1,18134.4,5,17227.68,3187.12
+ORD-2026-2359,2026-11-13,Nov,11,Q4,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Electronics,Portable SSD 1TB,2,7504.41,0,15008.82,3301.94
+ORD-2026-2360,2026-03-26,Mar,3,Q1,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Apparel,Denim Jacket,3,2467.31,0,7401.93,2590.68
+ORD-2026-2361,2026-01-02,Jan,1,Q1,CUST-1065,Divya Sharma,Corporate,South,Hyderabad,Apparel,Cotton Kurta Set,2,1571.34,15,2671.28,814.74
+ORD-2026-2362,2026-12-02,Dec,12,Q4,CUST-1052,Riya Deshmukh,Consumer,South,Bengaluru,Office Supplies,Laser Printer,1,11796.44,10,10616.8,1486.35
+ORD-2026-2363,2026-04-02,Apr,4,Q2,CUST-1083,Neha Menon,Consumer,South,Hyderabad,Apparel,Denim Jacket,1,2293.41,0,2293.41,802.69
+ORD-2026-2364,2026-01-08,Jan,1,Q1,CUST-1060,Nikhil Joshi,Consumer,West,Mumbai,Electronics,27-inch 4K Monitor,3,16150.33,15,41183.34,6795.25
+ORD-2026-2365,2026-06-19,Jun,6,Q2,CUST-1003,Kavya Rao,Corporate,South,Chennai,Apparel,Cotton Kurta Set,3,1570.79,10,4241.13,1399.57
+ORD-2026-2366,2026-03-31,Mar,3,Q1,CUST-1010,Karan Deshmukh,Consumer,West,Mumbai,Home & Kitchen,Ceramic Dinner Set,1,2527.2,10,2274.48,614.11
+ORD-2026-2367,2026-07-26,Jul,7,Q3,CUST-1073,Rohan Rao,Consumer,East,Kolkata,Office Supplies,Standing Desk,1,17309.84,5,16444.35,3042.2
+ORD-2026-2368,2026-02-04,Feb,2,Q1,CUST-1106,Rohan Sharma,Corporate,West,Pune,Electronics,Wireless Earbuds,4,2399.59,15,8158.61,1835.69
+ORD-2026-2369,2026-04-09,Apr,4,Q2,CUST-1112,Kavya Pillai,Consumer,North,Jaipur,Apparel,Denim Jacket,1,2360.37,10,2124.33,637.3
+ORD-2026-2370,2026-09-13,Sep,9,Q3,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Apparel,Cotton Kurta Set,1,1529.06,15,1299.7,396.41
+ORD-2026-2371,2026-09-18,Sep,9,Q3,CUST-1023,Nikhil Patel,Consumer,West,Pune,Apparel,Formal Shirt,2,1352.24,0,2704.48,973.61
+ORD-2026-2372,2026-06-12,Jun,6,Q2,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Apparel,Running Sneakers,2,2975.61,10,5356.1,1499.71
+ORD-2026-2373,2026-10-18,Oct,10,Q4,CUST-1018,Pooja Nair,Small Business,South,Hyderabad,Home & Kitchen,Air Fryer 4L,2,5742.33,5,10910.43,2673.06
+ORD-2026-2374,2026-09-09,Sep,9,Q3,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Electronics,Wireless Earbuds,2,2457.86,10,4424.15,1106.04
+ORD-2026-2375,2026-10-08,Oct,10,Q4,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,3,2419.45,10,6532.51,1633.13
+ORD-2026-2376,2026-12-21,Dec,12,Q4,CUST-1081,Pooja Rao,Consumer,South,Hyderabad,Office Supplies,Desk Organizer Set,1,1260.41,0,1260.41,441.14
+ORD-2026-2377,2026-05-16,May,5,Q2,CUST-1086,Neha Sen,Consumer,West,Pune,Home & Kitchen,Electric Kettle,1,1505.39,5,1430.12,393.28
+ORD-2026-2378,2026-12-10,Dec,12,Q4,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Apparel,Cotton Kurta Set,3,1599.15,0,4797.45,1823.03
+ORD-2026-2379,2026-10-07,Oct,10,Q4,CUST-1011,Divya Malhotra,Consumer,South,Hyderabad,Electronics,Smart Watch,1,4814.13,5,4573.42,1074.75
+ORD-2026-2380,2026-09-22,Sep,9,Q3,CUST-1003,Kavya Rao,Corporate,South,Chennai,Electronics,Mechanical Keyboard,2,4179.0,0,8358.0,2340.24
+ORD-2026-2381,2026-11-05,Nov,11,Q4,CUST-1031,Riya Malhotra,Consumer,South,Hyderabad,Apparel,Running Sneakers,3,3121.19,10,8427.21,2359.62
+ORD-2026-2382,2026-09-20,Sep,9,Q3,CUST-1049,Nikhil Rao,Small Business,South,Hyderabad,Electronics,Portable SSD 1TB,2,7479.24,0,14958.48,3290.87
+ORD-2026-2383,2026-09-22,Sep,9,Q3,CUST-1039,Aditya Patel,Small Business,West,Pune,Home & Kitchen,Ceramic Dinner Set,2,2614.72,10,4706.5,1270.76
+ORD-2026-2384,2026-01-02,Jan,1,Q1,CUST-1040,Riya Verma,Consumer,West,Pune,Office Supplies,Ergonomic Chair,1,8167.87,0,8167.87,2041.97
+ORD-2026-2385,2026-08-01,Aug,8,Q3,CUST-1004,Nikhil Rao,Consumer,East,Bhubaneswar,Home & Kitchen,Electric Kettle,3,1571.55,10,4243.18,1060.8
+ORD-2026-2386,2026-10-25,Oct,10,Q4,CUST-1118,Priya Agarwal,Consumer,South,Hyderabad,Home & Kitchen,Ceramic Dinner Set,2,2378.48,10,4281.26,1155.94
+ORD-2026-2387,2026-12-11,Dec,12,Q4,CUST-1092,Neha Sharma,Small Business,North,Chandigarh,Apparel,Formal Shirt,1,1255.18,10,1129.66,350.19
+ORD-2026-2388,2026-05-06,May,5,Q2,CUST-1076,Rahul Reddy,Consumer,East,Kolkata,Office Supplies,Ergonomic Chair,1,8394.67,15,7135.47,1248.71
+ORD-2026-2389,2026-11-26,Nov,11,Q4,CUST-1032,Meera Rao,Consumer,South,Chennai,Office Supplies,Desk Organizer Set,1,1333.52,10,1200.17,360.05
+ORD-2026-2390,2026-12-07,Dec,12,Q4,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Apparel,Denim Jacket,4,2422.42,0,9689.68,3391.39
+ORD-2026-2391,2026-11-22,Nov,11,Q4,CUST-1078,Aditya Reddy,Consumer,North,Chandigarh,Office Supplies,Desk Organizer Set,1,1313.15,10,1181.84,354.55
+ORD-2026-2392,2026-09-08,Sep,9,Q3,CUST-1015,Rahul Mehta,Consumer,South,Hyderabad,Apparel,Running Sneakers,2,2932.71,0,5865.42,1935.59
+ORD-2026-2393,2026-03-03,Mar,3,Q1,CUST-1017,Divya Menon,Corporate,North,Delhi,Apparel,Running Sneakers,3,2990.7,15,7626.28,1944.7
+ORD-2026-2394,2026-04-16,Apr,4,Q2,CUST-1079,Kabir Kulkarni,Consumer,North,Chandigarh,Apparel,Cotton Kurta Set,2,1641.3,5,3118.47,1107.06
+ORD-2026-2395,2026-11-13,Nov,11,Q4,CUST-1019,Nikhil Rao,Consumer,South,Hyderabad,Office Supplies,Desk Organizer Set,2,1288.23,5,2447.64,795.48
+ORD-2026-2396,2026-04-30,Apr,4,Q2,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Apparel,Running Sneakers,2,3051.67,5,5798.17,1768.44
+ORD-2026-2397,2026-09-06,Sep,9,Q3,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Home & Kitchen,Electric Kettle,1,1441.56,10,1297.4,324.35
+ORD-2026-2398,2026-03-10,Mar,3,Q1,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Home & Kitchen,LED Desk Lamp,2,1428.94,0,2857.88,971.68
+ORD-2026-2399,2026-11-14,Nov,11,Q4,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Electronics,27-inch 4K Monitor,3,14885.05,10,40189.63,7636.03
+ORD-2026-2400,2026-09-08,Sep,9,Q3,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Apparel,Running Sneakers,1,2964.88,5,2816.64,859.08
+ORD-2026-2401,2026-04-14,Apr,4,Q2,CUST-1013,Siddharth Nair,Consumer,South,Chennai,Home & Kitchen,Ceramic Dinner Set,1,2494.05,5,2369.35,698.96
+ORD-2026-2402,2026-10-23,Oct,10,Q4,CUST-1107,Arjun Agarwal,Consumer,West,Pune,Electronics,Mechanical Keyboard,1,4008.5,10,3607.65,829.76
+ORD-2026-2403,2026-08-11,Aug,8,Q3,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Office Supplies,Ergonomic Chair,2,8366.35,0,16732.7,4183.18
+ORD-2026-2404,2026-05-16,May,5,Q2,CUST-1109,Aarav Joshi,Small Business,West,Mumbai,Electronics,Wireless Earbuds,3,2419.48,0,7258.44,2177.53
+ORD-2026-2405,2026-09-14,Sep,9,Q3,CUST-1036,Kavya Bansal,Consumer,South,Chennai,Electronics,Wireless Earbuds,1,2442.7,5,2320.56,638.15
+ORD-2026-2406,2026-05-23,May,5,Q2,CUST-1099,Ananya Deshmukh,Consumer,East,Kolkata,Home & Kitchen,LED Desk Lamp,2,1367.42,5,2598.1,818.4
+ORD-2026-2407,2026-11-04,Nov,11,Q4,CUST-1094,Nikhil Rao,Consumer,North,Chandigarh,Home & Kitchen,Electric Kettle,1,1476.64,10,1328.98,332.25
+ORD-2026-2408,2026-06-29,Jun,6,Q2,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Office Supplies,Desk Organizer Set,2,1250.26,5,2375.49,772.03
+ORD-2026-2409,2026-05-27,May,5,Q2,CUST-1095,Ananya Pillai,Consumer,North,Delhi,Electronics,Smart Watch,1,4793.48,0,4793.48,1246.3
+ORD-2026-2410,2026-12-06,Dec,12,Q4,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,3,2471.12,5,7042.69,1936.74
+ORD-2026-2411,2026-11-02,Nov,11,Q4,CUST-1038,Arjun Patel,Corporate,East,Kolkata,Apparel,Cotton Kurta Set,4,1589.93,5,6041.73,2144.81
+ORD-2026-2412,2026-04-08,Apr,4,Q2,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Electronics,Portable SSD 1TB,2,7301.79,10,13143.22,2234.35
+ORD-2026-2413,2026-10-24,Oct,10,Q4,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Electronics,Smart Watch,2,5059.39,15,8600.96,1591.18
+ORD-2026-2414,2026-10-13,Oct,10,Q4,CUST-1071,Vikram Agarwal,Consumer,South,Chennai,Home & Kitchen,Air Fryer 4L,1,5284.8,0,5284.8,1426.9
+ORD-2026-2415,2026-12-09,Dec,12,Q4,CUST-1027,Kavya Agarwal,Consumer,South,Chennai,Home & Kitchen,Ceramic Dinner Set,1,2402.92,0,2402.92,768.93
+ORD-2026-2416,2026-09-13,Sep,9,Q3,CUST-1090,Aarav Nair,Consumer,North,Delhi,Apparel,Cotton Kurta Set,2,1588.82,0,3177.64,1207.5
+ORD-2026-2417,2026-04-29,Apr,4,Q2,CUST-1092,Neha Sharma,Small Business,North,Chandigarh,Electronics,Wireless Earbuds,3,2414.8,5,6882.18,1892.6
+ORD-2026-2418,2026-09-04,Sep,9,Q3,CUST-1029,Ananya Bansal,Consumer,South,Bengaluru,Home & Kitchen,Electric Kettle,2,1474.28,5,2801.13,770.31
+ORD-2026-2419,2026-11-18,Nov,11,Q4,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Home & Kitchen,Air Fryer 4L,4,5502.51,10,19809.04,4357.99
+ORD-2026-2420,2026-10-25,Oct,10,Q4,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Electronics,Wireless Earbuds,4,2473.39,0,9893.56,2968.07
+ORD-2026-2421,2026-08-15,Aug,8,Q3,CUST-1017,Divya Menon,Corporate,North,Delhi,Electronics,Smart Watch,4,4895.1,0,19580.4,5090.9
+ORD-2026-2422,2026-01-17,Jan,1,Q1,CUST-1043,Rahul Kulkarni,Corporate,West,Pune,Apparel,Formal Shirt,3,1326.52,10,3581.6,1110.3
+ORD-2026-2423,2026-05-05,May,5,Q2,CUST-1027,Kavya Agarwal,Consumer,South,Chennai,Home & Kitchen,Electric Kettle,1,1468.92,5,1395.47,383.75
+ORD-2026-2424,2026-02-20,Feb,2,Q1,CUST-1117,Karan Joshi,Corporate,East,Bhubaneswar,Home & Kitchen,LED Desk Lamp,5,1457.01,10,6556.55,1901.4
+ORD-2026-2425,2026-04-11,Apr,4,Q2,CUST-1089,Ananya Reddy,Consumer,North,Jaipur,Office Supplies,Laser Printer,1,11696.23,10,10526.61,1473.73
+ORD-2026-2426,2026-03-01,Mar,3,Q1,CUST-1045,Arjun Patel,Small Business,South,Chennai,Home & Kitchen,LED Desk Lamp,1,1433.46,10,1290.11,374.13
+ORD-2026-2427,2026-10-11,Oct,10,Q4,CUST-1032,Meera Rao,Consumer,South,Chennai,Electronics,Portable SSD 1TB,3,7241.4,5,20637.99,4024.41
+ORD-2026-2428,2026-04-13,Apr,4,Q2,CUST-1066,Aditya Patel,Corporate,East,Kolkata,Electronics,Mechanical Keyboard,4,3892.84,0,15571.36,4359.98
+ORD-2026-2429,2026-10-31,Oct,10,Q4,CUST-1005,Sneha Chauhan,Consumer,North,Chandigarh,Office Supplies,Standing Desk,1,18053.3,0,18053.3,3791.19
+ORD-2026-2430,2026-06-28,Jun,6,Q2,CUST-1039,Aditya Patel,Small Business,West,Pune,Home & Kitchen,Ceramic Dinner Set,3,2495.32,10,6737.36,1819.09
+ORD-2026-2431,2026-09-01,Sep,9,Q3,CUST-1109,Aarav Joshi,Small Business,West,Mumbai,Office Supplies,Desk Organizer Set,2,1290.46,5,2451.87,796.86
+ORD-2026-2432,2026-03-14,Mar,3,Q1,CUST-1086,Neha Sen,Consumer,West,Pune,Apparel,Denim Jacket,1,2290.4,0,2290.4,801.64
+ORD-2026-2433,2026-06-18,Jun,6,Q2,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,1,2559.9,0,2559.9,767.97
+ORD-2026-2434,2026-07-16,Jul,7,Q3,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Office Supplies,Desk Organizer Set,2,1300.18,5,2470.34,802.86
+ORD-2026-2435,2026-06-27,Jun,6,Q2,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Office Supplies,Ergonomic Chair,3,8621.86,5,24572.3,5528.77
+ORD-2026-2436,2026-08-06,Aug,8,Q3,CUST-1079,Kabir Kulkarni,Consumer,North,Chandigarh,Electronics,Mechanical Keyboard,2,3959.25,0,7918.5,2217.18
+ORD-2026-2437,2026-07-31,Jul,7,Q3,CUST-1095,Ananya Pillai,Consumer,North,Delhi,Home & Kitchen,Air Fryer 4L,1,5559.5,0,5559.5,1501.07
+ORD-2026-2438,2026-08-30,Aug,8,Q3,CUST-1103,Siddharth Deshmukh,Corporate,North,Chandigarh,Office Supplies,Laser Printer,3,11579.2,5,33000.72,5445.12
+ORD-2026-2439,2026-10-08,Oct,10,Q4,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,1,4039.11,5,3837.15,978.47
+ORD-2026-2440,2026-09-19,Sep,9,Q3,CUST-1108,Priya Iyer,Consumer,West,Mumbai,Office Supplies,Desk Organizer Set,3,1319.61,10,3562.95,1068.88
+ORD-2026-2441,2026-09-01,Sep,9,Q3,CUST-1029,Ananya Bansal,Consumer,South,Bengaluru,Office Supplies,Laser Printer,1,11545.37,5,10968.1,1809.74
+ORD-2026-2442,2026-04-09,Apr,4,Q2,CUST-1103,Siddharth Deshmukh,Corporate,North,Chandigarh,Apparel,Cotton Kurta Set,2,1574.63,5,2991.8,1062.09
+ORD-2026-2443,2026-09-20,Sep,9,Q3,CUST-1107,Arjun Agarwal,Consumer,West,Pune,Home & Kitchen,Electric Kettle,3,1471.83,5,4194.72,1153.55
+ORD-2026-2444,2026-02-15,Feb,2,Q1,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Home & Kitchen,LED Desk Lamp,2,1457.68,0,2915.36,991.22
+ORD-2026-2445,2026-01-26,Jan,1,Q1,CUST-1068,Ananya Patel,Corporate,West,Pune,Office Supplies,Standing Desk,5,18460.86,10,83073.87,13291.82
+ORD-2026-2446,2026-09-27,Sep,9,Q3,CUST-1002,Ananya Kaur,Consumer,South,Chennai,Electronics,Wireless Earbuds,1,2394.26,0,2394.26,718.28
+ORD-2026-2447,2026-11-29,Nov,11,Q4,CUST-1068,Ananya Patel,Corporate,West,Pune,Home & Kitchen,LED Desk Lamp,3,1408.83,5,4015.17,1264.78
+ORD-2026-2448,2026-02-22,Feb,2,Q1,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Apparel,Cotton Kurta Set,2,1549.27,5,2943.61,1044.98
+ORD-2026-2449,2026-02-01,Feb,2,Q1,CUST-1110,Ananya Rao,Consumer,South,Bengaluru,Apparel,Denim Jacket,1,2379.51,5,2260.53,734.67
+ORD-2026-2450,2026-03-12,Mar,3,Q1,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer Set,1,1358.39,10,1222.55,366.76
+ORD-2026-2451,2026-12-01,Dec,12,Q4,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Electronics,27-inch 4K Monitor,1,14729.39,10,13256.45,2518.73
+ORD-2026-2452,2026-08-31,Aug,8,Q3,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Apparel,Denim Jacket,3,2294.46,10,6195.04,1858.51
+ORD-2026-2453,2026-09-18,Sep,9,Q3,CUST-1028,Kabir Patel,Corporate,South,Hyderabad,Electronics,Portable SSD 1TB,2,7433.53,0,14867.06,3270.75
+ORD-2026-2454,2026-11-11,Nov,11,Q4,CUST-1063,Aarav Iyer,Consumer,West,Pune,Electronics,Smart Watch,1,5170.92,0,5170.92,1344.44
+ORD-2026-2455,2026-02-05,Feb,2,Q1,CUST-1051,Ananya Pillai,Consumer,North,Delhi,Office Supplies,Desk Organizer Set,2,1291.21,10,2324.18,697.25
+ORD-2026-2456,2026-06-10,Jun,6,Q2,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Office Supplies,Standing Desk,3,17494.37,5,49858.95,9223.91
+ORD-2026-2457,2026-09-09,Sep,9,Q3,CUST-1056,Simran Patel,Consumer,North,Chandigarh,Apparel,Denim Jacket,2,2493.32,0,4986.64,1745.32
+ORD-2026-2458,2026-06-01,Jun,6,Q2,CUST-1048,Rohan Sharma,Corporate,North,Delhi,Electronics,27-inch 4K Monitor,2,15379.15,0,30758.3,7381.99
+ORD-2026-2459,2026-07-03,Jul,7,Q3,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Apparel,Running Sneakers,2,3044.61,5,5784.76,1764.35
+ORD-2026-2460,2026-12-21,Dec,12,Q4,CUST-1013,Siddharth Nair,Consumer,South,Chennai,Electronics,27-inch 4K Monitor,1,14777.66,5,14038.78,3018.34
+ORD-2026-2461,2026-12-04,Dec,12,Q4,CUST-1028,Kabir Patel,Corporate,South,Hyderabad,Electronics,Wireless Earbuds,3,2530.15,10,6831.41,1707.85
+ORD-2026-2462,2026-11-30,Nov,11,Q4,CUST-1016,Nikhil Joshi,Small Business,West,Ahmedabad,Home & Kitchen,LED Desk Lamp,1,1392.57,15,1183.68,313.68
+ORD-2026-2463,2026-12-10,Dec,12,Q4,CUST-1077,Aarav Mehta,Consumer,South,Hyderabad,Apparel,Cotton Kurta Set,1,1571.84,15,1336.06,407.5
+ORD-2026-2464,2026-06-20,Jun,6,Q2,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Office Supplies,Ergonomic Chair,2,8350.42,5,15865.8,3569.8
+ORD-2026-2465,2026-10-20,Oct,10,Q4,CUST-1054,Siddharth Chauhan,Small Business,South,Bengaluru,Electronics,Portable SSD 1TB,3,7369.57,10,19897.84,3382.63
+ORD-2026-2466,2026-05-23,May,5,Q2,CUST-1042,Rahul Gupta,Consumer,South,Bengaluru,Apparel,Cotton Kurta Set,1,1634.4,5,1552.68,551.2
+ORD-2026-2467,2026-03-21,Mar,3,Q1,CUST-1115,Pooja Iyer,Small Business,South,Hyderabad,Electronics,27-inch 4K Monitor,3,15615.31,15,39819.04,6570.14
+ORD-2026-2468,2026-11-01,Nov,11,Q4,CUST-1013,Siddharth Nair,Consumer,South,Chennai,Electronics,27-inch 4K Monitor,1,16056.77,0,16056.77,3853.62
+ORD-2026-2469,2026-05-11,May,5,Q2,CUST-1098,Nikhil Deshmukh,Consumer,North,Jaipur,Apparel,Cotton Kurta Set,1,1580.29,5,1501.28,532.95
+ORD-2026-2470,2026-12-07,Dec,12,Q4,CUST-1085,Pooja Joshi,Consumer,West,Pune,Electronics,Portable SSD 1TB,2,7744.46,5,14714.47,2869.32
+ORD-2026-2471,2026-10-26,Oct,10,Q4,CUST-1059,Pooja Kulkarni,Corporate,West,Mumbai,Home & Kitchen,LED Desk Lamp,3,1378.43,0,4135.29,1406.0
+ORD-2026-2472,2026-05-16,May,5,Q2,CUST-1013,Siddharth Nair,Consumer,South,Chennai,Apparel,Running Sneakers,1,3028.11,5,2876.7,877.39
+ORD-2026-2473,2026-09-09,Sep,9,Q3,CUST-1106,Rohan Sharma,Corporate,West,Pune,Office Supplies,Standing Desk,4,18861.19,5,71672.52,13259.42
+ORD-2026-2474,2026-08-08,Aug,8,Q3,CUST-1112,Kavya Pillai,Consumer,North,Jaipur,Electronics,Smart Watch,1,5100.73,10,4590.66,964.04
+ORD-2026-2475,2026-12-12,Dec,12,Q4,CUST-1111,Divya Sen,Consumer,South,Chennai,Electronics,Wireless Earbuds,1,2483.41,5,2359.24,648.79
+ORD-2026-2476,2026-03-21,Mar,3,Q1,CUST-1044,Sneha Nair,Corporate,South,Hyderabad,Home & Kitchen,Ceramic Dinner Set,2,2455.14,15,4173.74,1022.57
+ORD-2026-2477,2026-01-13,Jan,1,Q1,CUST-1016,Nikhil Joshi,Small Business,West,Ahmedabad,Electronics,27-inch 4K Monitor,2,15411.85,10,27741.33,5270.85
+ORD-2026-2478,2026-12-24,Dec,12,Q4,CUST-1045,Arjun Patel,Small Business,South,Chennai,Office Supplies,Standing Desk,1,18369.47,0,18369.47,3857.59
+ORD-2026-2479,2026-06-15,Jun,6,Q2,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Office Supplies,Desk Organizer Set,1,1288.58,0,1288.58,451.0
+ORD-2026-2480,2026-06-12,Jun,6,Q2,CUST-1060,Nikhil Joshi,Consumer,West,Mumbai,Office Supplies,Ergonomic Chair,1,8917.66,0,8917.66,2229.41
+ORD-2026-2481,2026-03-04,Mar,3,Q1,CUST-1118,Priya Agarwal,Consumer,South,Hyderabad,Electronics,Smart Watch,2,5043.89,5,9583.39,2252.1
+ORD-2026-2482,2026-11-22,Nov,11,Q4,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Apparel,Formal Shirt,3,1267.29,5,3611.78,1209.95
+ORD-2026-2483,2026-06-02,Jun,6,Q2,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Apparel,Denim Jacket,4,2392.52,0,9570.08,3349.53
+ORD-2026-2484,2026-10-28,Oct,10,Q4,CUST-1012,Aditya Nair,Consumer,North,Chandigarh,Electronics,27-inch 4K Monitor,3,15363.37,0,46090.11,11061.63
+ORD-2026-2485,2026-11-17,Nov,11,Q4,CUST-1088,Aditya Gupta,Consumer,East,Kolkata,Apparel,Formal Shirt,1,1245.96,0,1245.96,448.55
+ORD-2026-2486,2026-10-03,Oct,10,Q4,CUST-1055,Sneha Mehta,Consumer,North,Chandigarh,Office Supplies,Ergonomic Chair,2,8206.07,10,14770.93,2954.19
+ORD-2026-2487,2026-02-22,Feb,2,Q1,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Office Supplies,Desk Organizer Set,2,1348.6,5,2562.34,832.76
+ORD-2026-2488,2026-08-18,Aug,8,Q3,CUST-1008,Ananya Bansal,Small Business,South,Hyderabad,Office Supplies,Desk Organizer Set,3,1261.62,10,3406.37,1021.91
+ORD-2026-2489,2026-02-01,Feb,2,Q1,CUST-1061,Pooja Malhotra,Small Business,North,Chandigarh,Apparel,Cotton Kurta Set,2,1584.79,0,3169.58,1204.44
+ORD-2026-2490,2026-11-25,Nov,11,Q4,CUST-1096,Arjun Rao,Corporate,West,Ahmedabad,Electronics,27-inch 4K Monitor,3,16047.82,0,48143.46,11554.43
+ORD-2026-2491,2026-12-08,Dec,12,Q4,CUST-1007,Rohan Iyer,Corporate,North,Chandigarh,Office Supplies,Desk Organizer Set,4,1263.72,10,4549.39,1364.82
+ORD-2026-2492,2026-11-26,Nov,11,Q4,CUST-1024,Aditya Sharma,Consumer,South,Chennai,Home & Kitchen,LED Desk Lamp,1,1386.05,5,1316.75,414.78
+ORD-2026-2493,2026-04-18,Apr,4,Q2,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Home & Kitchen,Air Fryer 4L,5,5771.93,0,28859.65,7792.11
+ORD-2026-2494,2026-11-11,Nov,11,Q4,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Electronics,Smart Watch,2,5190.4,5,9861.76,2317.51
+ORD-2026-2495,2026-03-20,Mar,3,Q1,CUST-1068,Ananya Patel,Corporate,West,Pune,Apparel,Denim Jacket,3,2486.77,0,7460.31,2611.11
+ORD-2026-2496,2026-09-16,Sep,9,Q3,CUST-1055,Sneha Mehta,Consumer,North,Chandigarh,Home & Kitchen,Air Fryer 4L,2,5722.2,15,9727.74,1896.91
+ORD-2026-2497,2026-10-12,Oct,10,Q4,CUST-1045,Arjun Patel,Small Business,South,Chennai,Apparel,Denim Jacket,2,2345.95,10,4222.71,1266.81
+ORD-2026-2498,2026-09-12,Sep,9,Q3,CUST-1002,Ananya Kaur,Consumer,South,Chennai,Home & Kitchen,Ceramic Dinner Set,1,2517.5,10,2265.75,611.75
+ORD-2026-2499,2026-10-08,Oct,10,Q4,CUST-1078,Aditya Reddy,Consumer,North,Chandigarh,Home & Kitchen,Electric Kettle,1,1458.4,5,1385.48,381.01
+ORD-2026-2500,2026-03-05,Mar,3,Q1,CUST-1034,Meera Deshmukh,Consumer,West,Mumbai,Office Supplies,Desk Organizer Set,2,1272.89,0,2545.78,891.02
+ORD-2026-2501,2026-05-17,May,5,Q2,CUST-1101,Priya Menon,Corporate,North,Delhi,Home & Kitchen,Air Fryer 4L,3,5728.89,15,14608.67,2848.69
+ORD-2026-2502,2026-09-01,Sep,9,Q3,CUST-1089,Ananya Reddy,Consumer,North,Jaipur,Apparel,Denim Jacket,2,2400.07,0,4800.14,1680.05
+ORD-2026-2503,2026-08-16,Aug,8,Q3,CUST-1047,Kabir Bansal,Corporate,East,Bhubaneswar,Electronics,27-inch 4K Monitor,2,15620.3,15,26554.51,4381.49
+ORD-2026-2504,2026-05-09,May,5,Q2,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Electronics,27-inch 4K Monitor,1,15085.36,5,14331.09,3081.18
+ORD-2026-2505,2026-01-02,Jan,1,Q1,CUST-1074,Priya Reddy,Consumer,West,Pune,Office Supplies,Laser Printer,1,11721.12,10,10549.01,1476.86
+ORD-2026-2506,2026-10-06,Oct,10,Q4,CUST-1041,Siddharth Bansal,Corporate,West,Pune,Office Supplies,Desk Organizer Set,3,1288.57,5,3672.42,1193.54
+ORD-2026-2507,2026-12-09,Dec,12,Q4,CUST-1110,Ananya Rao,Consumer,South,Bengaluru,Apparel,Cotton Kurta Set,2,1566.79,15,2663.54,812.38
+ORD-2026-2508,2026-09-04,Sep,9,Q3,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Apparel,Denim Jacket,3,2485.77,0,7457.31,2610.06
+ORD-2026-2509,2026-12-13,Dec,12,Q4,CUST-1068,Ananya Patel,Corporate,West,Pune,Apparel,Formal Shirt,4,1235.12,10,4446.43,1378.39
+ORD-2026-2510,2026-10-23,Oct,10,Q4,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Apparel,Running Sneakers,4,3126.98,5,11882.52,3624.17
+ORD-2026-2511,2026-03-18,Mar,3,Q1,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Electronics,Smart Watch,1,5053.89,0,5053.89,1314.01
+ORD-2026-2512,2026-12-11,Dec,12,Q4,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Office Supplies,Desk Organizer Set,2,1345.94,5,2557.29,831.12
+ORD-2026-2513,2026-04-07,Apr,4,Q2,CUST-1038,Arjun Patel,Corporate,East,Kolkata,Electronics,Wireless Earbuds,4,2607.81,5,9909.68,2725.16
+ORD-2026-2514,2026-10-23,Oct,10,Q4,CUST-1095,Ananya Pillai,Consumer,North,Delhi,Electronics,Mechanical Keyboard,2,3996.06,5,7592.51,1936.09
+ORD-2026-2515,2026-06-20,Jun,6,Q2,CUST-1027,Kavya Agarwal,Consumer,South,Chennai,Office Supplies,Desk Organizer Set,1,1249.5,0,1249.5,437.32
+ORD-2026-2516,2026-01-30,Jan,1,Q1,CUST-1021,Kavya Patel,Consumer,North,Chandigarh,Apparel,Cotton Kurta Set,1,1584.94,0,1584.94,602.28
+ORD-2026-2517,2026-06-01,Jun,6,Q2,CUST-1105,Neha Deshmukh,Small Business,East,Bhubaneswar,Electronics,Smart Watch,4,5028.3,5,19107.54,4490.27
+ORD-2026-2518,2026-08-03,Aug,8,Q3,CUST-1040,Riya Verma,Consumer,West,Pune,Office Supplies,Laser Printer,3,12156.38,0,36469.14,6929.14
+ORD-2026-2519,2026-09-25,Sep,9,Q3,CUST-1040,Riya Verma,Consumer,West,Pune,Home & Kitchen,Air Fryer 4L,1,5404.26,5,5134.05,1257.84
+ORD-2026-2520,2026-08-28,Aug,8,Q3,CUST-1112,Kavya Pillai,Consumer,North,Jaipur,Office Supplies,Standing Desk,1,17712.92,5,16827.27,3113.04
+ORD-2026-2521,2026-09-02,Sep,9,Q3,CUST-1001,Siddharth Gupta,Corporate,West,Mumbai,Apparel,Denim Jacket,5,2359.35,5,11206.91,3642.25
+ORD-2026-2522,2026-05-30,May,5,Q2,CUST-1077,Aarav Mehta,Consumer,South,Hyderabad,Office Supplies,Laser Printer,1,11807.86,10,10627.07,1487.79
+ORD-2026-2523,2026-09-17,Sep,9,Q3,CUST-1090,Aarav Nair,Consumer,North,Delhi,Home & Kitchen,Electric Kettle,1,1569.63,10,1412.67,353.17
+ORD-2026-2524,2026-12-24,Dec,12,Q4,CUST-1094,Nikhil Rao,Consumer,North,Chandigarh,Apparel,Running Sneakers,1,2938.66,10,2644.79,740.54
+ORD-2026-2525,2026-08-22,Aug,8,Q3,CUST-1085,Pooja Joshi,Consumer,West,Pune,Apparel,Cotton Kurta Set,1,1601.3,10,1441.17,475.59
+ORD-2026-2526,2026-11-02,Nov,11,Q4,CUST-1052,Riya Deshmukh,Consumer,South,Bengaluru,Office Supplies,Desk Organizer Set,1,1326.35,10,1193.71,358.11
+ORD-2026-2527,2026-07-10,Jul,7,Q3,CUST-1079,Kabir Kulkarni,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,1,2459.08,5,2336.13,642.44
+ORD-2026-2528,2026-09-10,Sep,9,Q3,CUST-1078,Aditya Reddy,Consumer,North,Chandigarh,Home & Kitchen,LED Desk Lamp,1,1383.6,5,1314.42,414.04
+ORD-2026-2529,2026-10-09,Oct,10,Q4,CUST-1087,Sneha Bansal,Small Business,South,Chennai,Office Supplies,Ergonomic Chair,2,8616.72,15,14648.42,2563.47
+ORD-2026-2530,2026-12-15,Dec,12,Q4,CUST-1048,Rohan Sharma,Corporate,North,Delhi,Electronics,Wireless Earbuds,2,2550.5,10,4590.9,1147.72
+ORD-2026-2531,2026-12-05,Dec,12,Q4,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Office Supplies,Desk Organizer Set,5,1278.83,5,6074.44,1974.19
+ORD-2026-2532,2026-06-21,Jun,6,Q2,CUST-1075,Neha Verma,Consumer,West,Ahmedabad,Office Supplies,Laser Printer,1,12310.87,5,11695.33,1929.73
+ORD-2026-2533,2026-09-10,Sep,9,Q3,CUST-1073,Rohan Rao,Consumer,East,Kolkata,Office Supplies,Desk Organizer Set,1,1318.09,5,1252.19,406.96
+ORD-2026-2534,2026-09-06,Sep,9,Q3,CUST-1046,Ananya Reddy,Consumer,East,Bhubaneswar,Office Supplies,Ergonomic Chair,3,8392.22,10,22658.99,4531.8
+ORD-2026-2535,2026-04-20,Apr,4,Q2,CUST-1098,Nikhil Deshmukh,Consumer,North,Jaipur,Home & Kitchen,Electric Kettle,1,1509.74,0,1509.74,452.92
+ORD-2026-2536,2026-05-07,May,5,Q2,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Apparel,Cotton Kurta Set,5,1645.64,10,7405.38,2443.78
+ORD-2026-2537,2026-11-14,Nov,11,Q4,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Apparel,Cotton Kurta Set,2,1560.3,10,2808.54,926.82
+ORD-2026-2538,2026-12-24,Dec,12,Q4,CUST-1101,Priya Menon,Corporate,North,Delhi,Office Supplies,Desk Organizer Set,2,1317.02,10,2370.64,711.19
+ORD-2026-2539,2026-02-05,Feb,2,Q1,CUST-1002,Ananya Kaur,Consumer,South,Chennai,Apparel,Cotton Kurta Set,2,1617.46,5,3073.17,1090.98
+ORD-2026-2540,2026-11-04,Nov,11,Q4,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,1,2408.36,0,2408.36,722.51
+ORD-2026-2541,2026-10-10,Oct,10,Q4,CUST-1006,Simran Sharma,Small Business,East,Bhubaneswar,Office Supplies,Ergonomic Chair,1,8301.65,10,7471.48,1494.3
+ORD-2026-2542,2026-03-31,Mar,3,Q1,CUST-1111,Divya Sen,Consumer,South,Chennai,Home & Kitchen,Electric Kettle,2,1465.01,10,2637.02,659.25
+ORD-2026-2543,2026-07-23,Jul,7,Q3,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Home & Kitchen,Air Fryer 4L,2,5605.74,5,10650.91,2609.47
+ORD-2026-2544,2026-10-09,Oct,10,Q4,CUST-1015,Rahul Mehta,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,4089.8,10,3680.82,846.59
+ORD-2026-2545,2026-12-05,Dec,12,Q4,CUST-1056,Simran Patel,Consumer,North,Chandigarh,Apparel,Cotton Kurta Set,1,1661.34,0,1661.34,631.31
+ORD-2026-2546,2026-11-06,Nov,11,Q4,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Home & Kitchen,Electric Kettle,2,1471.04,5,2794.98,768.62
+ORD-2026-2547,2026-02-23,Feb,2,Q1,CUST-1118,Priya Agarwal,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,4064.26,0,4064.26,1137.99
+ORD-2026-2548,2026-09-14,Sep,9,Q3,CUST-1001,Siddharth Gupta,Corporate,West,Mumbai,Electronics,Portable SSD 1TB,3,7219.85,0,21659.55,4765.1
+ORD-2026-2549,2026-07-29,Jul,7,Q3,CUST-1028,Kabir Patel,Corporate,South,Hyderabad,Office Supplies,Ergonomic Chair,4,8532.03,15,29008.9,5076.56
+ORD-2026-2550,2026-02-16,Feb,2,Q1,CUST-1010,Karan Deshmukh,Consumer,West,Mumbai,Home & Kitchen,Ceramic Dinner Set,1,2379.42,5,2260.45,666.83
+ORD-2026-2551,2026-01-17,Jan,1,Q1,CUST-1023,Nikhil Patel,Consumer,West,Pune,Office Supplies,Ergonomic Chair,2,8506.44,10,15311.59,3062.32
+ORD-2026-2552,2026-11-29,Nov,11,Q4,CUST-1091,Siddharth Agarwal,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,2,3810.43,10,6858.77,1577.52
+ORD-2026-2553,2026-09-05,Sep,9,Q3,CUST-1120,Ananya Joshi,Consumer,South,Hyderabad,Electronics,Smart Watch,3,5017.5,0,15052.5,3913.65
+ORD-2026-2554,2026-07-06,Jul,7,Q3,CUST-1070,Kabir Chauhan,Corporate,South,Bengaluru,Apparel,Formal Shirt,3,1340.01,10,3618.03,1121.59
+ORD-2026-2555,2026-07-07,Jul,7,Q3,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Electronics,Smart Watch,3,4806.59,10,12977.79,2725.34
+ORD-2026-2556,2026-12-18,Dec,12,Q4,CUST-1069,Nikhil Pillai,Small Business,North,Jaipur,Office Supplies,Ergonomic Chair,4,8536.31,15,29023.45,5079.1
+ORD-2026-2557,2026-08-02,Aug,8,Q3,CUST-1038,Arjun Patel,Corporate,East,Kolkata,Electronics,Portable SSD 1TB,2,7383.03,0,14766.06,3248.53
+ORD-2026-2558,2026-08-10,Aug,8,Q3,CUST-1014,Riya Joshi,Corporate,West,Ahmedabad,Office Supplies,Desk Organizer Set,3,1272.48,5,3626.57,1178.64
+ORD-2026-2559,2026-12-02,Dec,12,Q4,CUST-1030,Sneha Rao,Corporate,West,Ahmedabad,Electronics,27-inch 4K Monitor,3,16031.92,0,48095.76,11542.98
+ORD-2026-2560,2026-11-04,Nov,11,Q4,CUST-1089,Ananya Reddy,Consumer,North,Jaipur,Apparel,Running Sneakers,3,2884.48,5,8220.77,2507.33
+ORD-2026-2561,2026-11-13,Nov,11,Q4,CUST-1117,Karan Joshi,Corporate,East,Bhubaneswar,Electronics,27-inch 4K Monitor,3,15491.58,5,44151.0,9492.47
+ORD-2026-2562,2026-05-26,May,5,Q2,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Electronics,27-inch 4K Monitor,2,14819.17,10,26674.51,5068.16
+ORD-2026-2563,2026-07-16,Jul,7,Q3,CUST-1076,Rahul Reddy,Consumer,East,Kolkata,Electronics,Wireless Earbuds,2,2511.36,5,4771.58,1312.18
+ORD-2026-2564,2026-06-09,Jun,6,Q2,CUST-1005,Sneha Chauhan,Consumer,North,Chandigarh,Home & Kitchen,Ceramic Dinner Set,1,2534.85,5,2408.11,710.39
+ORD-2026-2565,2026-08-18,Aug,8,Q3,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Home & Kitchen,Air Fryer 4L,1,5564.6,10,5008.14,1101.79
+ORD-2026-2566,2026-12-10,Dec,12,Q4,CUST-1097,Vikram Chauhan,Corporate,South,Chennai,Electronics,Mechanical Keyboard,3,4130.25,5,11771.21,3001.66
+ORD-2026-2567,2026-10-29,Oct,10,Q4,CUST-1053,Divya Mehta,Consumer,North,Chandigarh,Home & Kitchen,Electric Kettle,1,1563.17,0,1563.17,468.95
+ORD-2026-2568,2026-09-26,Sep,9,Q3,CUST-1072,Siddharth Bansal,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer Set,2,1243.22,15,2113.47,581.2
+ORD-2026-2569,2026-08-02,Aug,8,Q3,CUST-1025,Simran Mehta,Corporate,North,Chandigarh,Electronics,27-inch 4K Monitor,5,16063.55,10,72285.98,13734.34
+ORD-2026-2570,2026-06-10,Jun,6,Q2,CUST-1054,Siddharth Chauhan,Small Business,South,Bengaluru,Electronics,Mechanical Keyboard,1,3958.06,15,3364.35,689.69
+ORD-2026-2571,2026-02-05,Feb,2,Q1,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Electronics,Mechanical Keyboard,1,4025.42,5,3824.15,975.16
+ORD-2026-2572,2026-05-01,May,5,Q2,CUST-1082,Rohan Malhotra,Corporate,West,Pune,Electronics,Smart Watch,2,4999.27,15,8498.76,1572.27
+ORD-2026-2573,2026-11-03,Nov,11,Q4,CUST-1022,Aditya Deshmukh,Corporate,West,Pune,Home & Kitchen,LED Desk Lamp,2,1371.96,0,2743.92,932.93
+ORD-2026-2574,2026-08-12,Aug,8,Q3,CUST-1092,Neha Sharma,Small Business,North,Chandigarh,Electronics,27-inch 4K Monitor,3,16010.69,15,40827.26,6736.5
+ORD-2026-2575,2026-12-14,Dec,12,Q4,CUST-1009,Sneha Sen,Consumer,South,Bengaluru,Apparel,Formal Shirt,1,1317.25,5,1251.39,419.22
+ORD-2026-2576,2026-05-13,May,5,Q2,CUST-1074,Priya Reddy,Consumer,West,Pune,Electronics,Wireless Earbuds,1,2563.75,5,2435.56,669.78
+ORD-2026-2577,2026-09-22,Sep,9,Q3,CUST-1106,Rohan Sharma,Corporate,West,Pune,Office Supplies,Desk Organizer Set,2,1279.13,10,2302.43,690.73
+ORD-2026-2578,2026-12-06,Dec,12,Q4,CUST-1057,Kabir Pillai,Consumer,North,Chandigarh,Office Supplies,Standing Desk,1,17603.62,5,16723.44,3093.84
+ORD-2026-2579,2026-10-03,Oct,10,Q4,CUST-1101,Priya Menon,Corporate,North,Delhi,Apparel,Running Sneakers,5,3036.99,15,12907.21,3291.34
+ORD-2026-2580,2026-10-09,Oct,10,Q4,CUST-1037,Sneha Menon,Small Business,North,Chandigarh,Electronics,27-inch 4K Monitor,2,15721.86,5,29871.53,6422.38
+ORD-2026-2581,2026-06-01,Jun,6,Q2,CUST-1102,Neha Iyer,Corporate,West,Ahmedabad,Office Supplies,Standing Desk,5,17225.43,5,81820.79,15136.85
+ORD-2026-2582,2026-01-01,Jan,1,Q1,CUST-1056,Simran Patel,Consumer,North,Chandigarh,Office Supplies,Standing Desk,3,18400.71,5,52442.02,9701.77
+ORD-2026-2583,2026-06-07,Jun,6,Q2,CUST-1035,Priya Mehta,Consumer,North,Delhi,Apparel,Formal Shirt,1,1239.35,0,1239.35,446.17
+ORD-2026-2584,2026-10-03,Oct,10,Q4,CUST-1068,Ananya Patel,Corporate,West,Pune,Electronics,Smart Watch,4,5173.26,10,18623.74,3910.99
+ORD-2026-2585,2026-03-11,Mar,3,Q1,CUST-1020,Ananya Agarwal,Consumer,East,Bhubaneswar,Apparel,Denim Jacket,1,2480.14,0,2480.14,868.05
+ORD-2026-2586,2026-08-22,Aug,8,Q3,CUST-1042,Rahul Gupta,Consumer,South,Bengaluru,Electronics,Portable SSD 1TB,1,7138.07,5,6781.17,1322.33
+ORD-2026-2587,2026-10-31,Oct,10,Q4,CUST-1098,Nikhil Deshmukh,Consumer,North,Jaipur,Electronics,Mechanical Keyboard,2,3873.7,0,7747.4,2169.27
+ORD-2026-2588,2026-02-05,Feb,2,Q1,CUST-1004,Nikhil Rao,Consumer,East,Bhubaneswar,Apparel,Running Sneakers,1,3060.38,5,2907.36,886.74
+ORD-2026-2589,2026-12-01,Dec,12,Q4,CUST-1025,Simran Mehta,Corporate,North,Chandigarh,Apparel,Formal Shirt,4,1298.19,5,4933.12,1652.6
+ORD-2026-2590,2026-06-07,Jun,6,Q2,CUST-1050,Kavya Reddy,Corporate,West,Mumbai,Electronics,27-inch 4K Monitor,5,15791.33,5,75008.82,16126.9
+ORD-2026-2591,2026-06-27,Jun,6,Q2,CUST-1047,Kabir Bansal,Corporate,East,Bhubaneswar,Home & Kitchen,LED Desk Lamp,2,1436.77,10,2586.19,750.0
+ORD-2026-2592,2026-12-18,Dec,12,Q4,CUST-1010,Karan Deshmukh,Consumer,West,Mumbai,Home & Kitchen,Air Fryer 4L,1,5243.72,5,4981.53,1220.47
+ORD-2026-2593,2026-12-16,Dec,12,Q4,CUST-1047,Kabir Bansal,Corporate,East,Bhubaneswar,Office Supplies,Ergonomic Chair,2,8476.28,15,14409.68,2521.69
+ORD-2026-2594,2026-10-18,Oct,10,Q4,CUST-1036,Kavya Bansal,Consumer,South,Chennai,Home & Kitchen,Ceramic Dinner Set,1,2530.59,10,2277.53,614.93
+ORD-2026-2595,2026-04-03,Apr,4,Q2,CUST-1025,Simran Mehta,Corporate,North,Chandigarh,Office Supplies,Laser Printer,3,12013.2,15,30633.66,3522.87
+ORD-2026-2596,2026-06-05,Jun,6,Q2,CUST-1033,Karan Agarwal,Small Business,East,Bhubaneswar,Home & Kitchen,Air Fryer 4L,3,5396.35,10,14570.15,3205.43
+ORD-2026-2597,2026-07-23,Jul,7,Q3,CUST-1039,Aditya Patel,Small Business,West,Pune,Office Supplies,Ergonomic Chair,3,8552.76,0,25658.28,6414.57
+ORD-2026-2598,2026-05-13,May,5,Q2,CUST-1106,Rohan Sharma,Corporate,West,Pune,Home & Kitchen,Air Fryer 4L,3,5439.97,15,13871.92,2705.02
+ORD-2026-2599,2026-08-23,Aug,8,Q3,CUST-1089,Ananya Reddy,Consumer,North,Jaipur,Electronics,Portable SSD 1TB,2,7613.08,5,14464.85,2820.65
+ORD-2026-2600,2026-02-24,Feb,2,Q1,CUST-1060,Nikhil Joshi,Consumer,West,Mumbai,Electronics,Smart Watch,1,5047.33,5,4794.96,1126.82

@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2024.1.0 (20241.24.0312.1421)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='business_sales_dataset' inline='true' name='federated.1bizsales2026' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='business_sales_dataset' name='textscan.1bizsales2026'>
+            <connection class='textscan' directory='.' filename='business_sales_dataset.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1bizsales2026' name='business_sales_dataset.csv' table='[business_sales_dataset#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='Order_ID' ordinal='0' />
+            <column datatype='date' name='Order_Date' ordinal='1' />
+            <column datatype='string' name='Month' ordinal='2' />
+            <column datatype='integer' name='Month_Num' ordinal='3' />
+            <column datatype='string' name='Quarter' ordinal='4' />
+            <column datatype='string' name='Customer_ID' ordinal='5' />
+            <column datatype='string' name='Customer_Name' ordinal='6' />
+            <column datatype='string' name='Customer_Segment' ordinal='7' />
+            <column datatype='string' name='Region' ordinal='8' />
+            <column datatype='string' name='City' ordinal='9' />
+            <column datatype='string' name='Category' ordinal='10' />
+            <column datatype='string' name='Product_Name' ordinal='11' />
+            <column datatype='integer' name='Quantity' ordinal='12' />
+            <column datatype='real' name='Unit_Price_INR' ordinal='13' />
+            <column datatype='integer' name='Discount_Pct' ordinal='14' />
+            <column datatype='real' name='Sales_INR' ordinal='15' />
+            <column datatype='real' name='Profit_INR' ordinal='16' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Customer_ID]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Month]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Month_Num]' role='dimension' type='ordinal' />
+      <column datatype='date' name='[Order_Date]' role='dimension' type='ordinal' />
+      <column datatype='real' name='[Profit_INR]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+      <column datatype='real' name='[Sales_INR]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sales Trend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='business_sales_dataset' name='federated.1bizsales2026' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bizsales2026'>
+            <column datatype='date' name='[Order_Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales_INR]' role='measure' type='quantitative' />
+            <column-instance column='[Order_Date]' derivation='Month' name='[mn:Order_Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales_INR]' derivation='Sum' name='[sum:Sales_INR:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1bizsales2026].[none:Region:nk]'>
+            <groupfilter function='level-members' level='[none:Region:nk]' />
+          </filter>
+          <slices>
+            <column>[federated.1bizsales2026].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.1bizsales2026].[sum:Sales_INR:qk]</rows>
+        <cols>[federated.1bizsales2026].[mn:Order_Date:ok]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Customers by Segment'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='business_sales_dataset' name='federated.1bizsales2026' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bizsales2026'>
+            <column datatype='string' name='[Customer_ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales_INR]' role='measure' type='quantitative' />
+            <column-instance column='[Customer_ID]' derivation='CountD' name='[ctd:Customer_ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales_INR]' derivation='Sum' name='[sum:Sales_INR:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1bizsales2026].[none:Region:nk]'>
+            <groupfilter function='level-members' level='[none:Region:nk]' />
+          </filter>
+          <slices>
+            <column>[federated.1bizsales2026].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.1bizsales2026].[ctd:Customer_ID:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1bizsales2026].[none:Customer_Segment:nk]</rows>
+        <cols>[federated.1bizsales2026].[sum:Sales_INR:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Region &amp; Category Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='business_sales_dataset' name='federated.1bizsales2026' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bizsales2026'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales_INR]' role='measure' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales_INR]' derivation='Sum' name='[sum:Sales_INR:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1bizsales2026].[none:Region:nk]'>
+            <groupfilter function='level-members' level='[none:Region:nk]' />
+          </filter>
+          <slices>
+            <column>[federated.1bizsales2026].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1bizsales2026].[none:Category:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1bizsales2026].[sum:Sales_INR:qk]</rows>
+        <cols>[federated.1bizsales2026].[none:Region:nk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Business Intelligence Dashboard'>
+      <style />
+      <size maxheight='820' maxwidth='1280' minheight='820' minwidth='1280' />
+      <datasources>
+        <datasource caption='business_sales_dataset' name='federated.1bizsales2026' />
+      </datasources>
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='48000' id='2' name='Sales Trend' w='80000' x='0' y='0' />
+          <zone h='48000' id='3' mode='checkdropdown' name='Sales Trend' param='[federated.1bizsales2026].[none:Region:nk]' type-v2='filter' w='20000' x='80000' y='0' />
+          <zone h='52000' id='4' name='Customers by Segment' w='50000' x='0' y='48000' />
+          <zone h='52000' id='5' name='Region &amp; Category Sales' w='50000' x='50000' y='48000' />
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows>
+    <window class='dashboard' maximized='true' name='Business Intelligence Dashboard'>
+      <viewpoints>
+        <viewpoint name='Sales Trend' />
+        <viewpoint name='Customers by Segment' />
+        <viewpoint name='Region &amp; Category Sales' />
+      </viewpoints>
+      <active id='1' />
+    </window>
+  </windows>
+</workbook>
